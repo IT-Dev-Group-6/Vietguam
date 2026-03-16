@@ -1,0 +1,2 @@
+-Dropshot- [DCS],  — Yesterday at 10:37 PM
+Can you take a look in the log for Vietguam at just before 0744 hours in the miz file to see what caused it to lag out? Or is that something that requires the mission to be restarted?

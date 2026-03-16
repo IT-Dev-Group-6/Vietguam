@@ -1,0 +1,1022 @@
+=== Log opened UTC 2026-03-10 17:56:20
+2026-03-10 17:56:20.266 INFO    APP (Main): Disabling vectored exception handler, some debug info will be unavailable.
+2026-03-10 17:56:20.270 INFO    EDCORE (Main): Created boot pool: n:16
+2026-03-10 17:56:20.271 INFO    APP (Main): Command line: "C:\Program Files\Eagle Dynamics\DCS World Server\bin\DCS_server.exe" -w MemphisBBQ
+2026-03-10 17:56:20.271 INFO    APP (Main): DCS/2.9.24.20232 (x86_64; MT; Windows NT 10.0.26100)
+2026-03-10 17:56:20.271 INFO    APP (Main): Application revision: 260232
+2026-03-10 17:56:20.271 INFO    APP (Main): Renderer revision: 26305
+2026-03-10 17:56:20.271 INFO    APP (Main): Terrain revision: 26363
+2026-03-10 17:56:20.272 INFO    APP (Main): Build number: 463
+2026-03-10 17:56:20.272 INFO    APP (Main): CPU cores: 8, threads: 16, System RAM: 96037 MB, Pagefile: 12362 MB
+2026-03-10 17:56:21.729 INFO    ASYNCNET (20732): Login success.
+2026-03-10 17:56:23.264 INFO    ASYNCNET (20732): Got auth data.
+2026-03-10 17:56:23.525 INFO    APP (Main): Successfully got authorization data.
+2026-03-10 17:56:23.585 INFO    EDCORE (Main): (dDispatcher)enterToState_:0
+2026-03-10 17:56:23.586 INFO    Dispatcher (Main): 2026/3/10 13:56 V2404051500
+2026-03-10 17:56:23.586 INFO    ASYNCNET (Main): ProtocolVersion: 418
+2026-03-10 17:56:23.586 INFO    ASYNCNET (Main): Adding LAN search interface 0: 127.0.0.1 "IPv4 Loopback"
+2026-03-10 17:56:23.586 INFO    ASYNCNET (Main): Adding LAN search interface 0: 255.255.255.255 "IPv4 Broadcast"
+2026-03-10 17:56:23.587 INFO    ED_SOUND (Main): Using driver: dummy
+2026-03-10 17:56:23.587 INFO    ED_SOUND (Main): Found 0 available audio device(s):
+2026-03-10 17:56:23.587 ERROR   EDCORE (Main): Failed to load C:/Program Files/Eagle Dynamics/DCS World Server/bin/dx11backend.dll: (126) The specified module could not be found.
+2026-03-10 17:56:23.614 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/dxgui_edge_render.dll
+2026-03-10 17:56:23.614 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/edterrain4.dll
+2026-03-10 17:56:23.638 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-direct_output.dll
+2026-03-10 17:56:23.665 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-dxgui.dll
+2026-03-10 17:56:23.696 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-dxguiWin.dll
+2026-03-10 17:56:23.722 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-ED_demosceneAPI.dll
+2026-03-10 17:56:23.747 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-guid.dll
+2026-03-10 17:56:23.773 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_axes_tune.dll
+2026-03-10 17:56:23.799 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_demoscene.dll
+2026-03-10 17:56:23.825 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_nodes_map.dll
+2026-03-10 17:56:23.856 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_overlay.dll
+2026-03-10 17:56:23.887 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_ruler.dll
+2026-03-10 17:56:23.915 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_user_container.dll
+2026-03-10 17:56:23.991 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_video_player.dll
+2026-03-10 17:56:24.019 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-gui_webview.dll
+2026-03-10 17:56:24.046 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-librs232.dll
+2026-03-10 17:56:24.071 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-magvar.dll
+2026-03-10 17:56:24.095 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-md5.dll
+2026-03-10 17:56:24.118 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-mime.dll
+2026-03-10 17:56:24.143 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-minizip.dll
+2026-03-10 17:56:24.171 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-MissionGenerator.dll
+2026-03-10 17:56:24.196 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-reg.dll
+2026-03-10 17:56:24.233 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-socket.dll
+2026-03-10 17:56:24.233 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-terrain.dll
+2026-03-10 17:56:24.260 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/lua-textutil.dll
+2026-03-10 17:56:24.260 INFO    Dispatcher (Main): InitLow
+2026-03-10 17:56:24.261 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/bin/CockpitBase.dll
+2026-03-10 17:56:24.279 INFO    Dispatcher (Main): Loading installed modules...
+2026-03-10 17:56:25.560 INFO    SECURITYCONTROL (Main): Loaded .\Mods\tech\WWII Units\dcs_module.pak.crypt
+2026-03-10 17:56:30.127 INFO    Scripting (Main): OBSOLETE mount_vfs_sound_path() used in ./CoreMods/aircraft/AJS37/entry.lua
+2026-03-10 17:56:30.616 INFO    Scripting (Main): OBSOLETE mount_vfs_sound_path() used in ./CoreMods/aircraft/C130J/entry.lua
+2026-03-10 17:56:31.223 INFO    Scripting (Main): OBSOLETE mount_vfs_sound_path() used in ./CoreMods/aircraft/F-4E/entry.lua
+2026-03-10 17:56:31.581 INFO    Scripting (Main): OBSOLETE mount_vfs_sound_path() used in ./CoreMods/aircraft/Hawk/Hawk.lua
+2026-03-10 17:56:33.211 INFO    Scripting (Main): OBSOLETE mount_vfs_sound_path() used in C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/A-4E-C/entry.lua
+2026-03-10 17:56:33.273 INFO    Scripting (Main): OBSOLETE mount_vfs_sound_path() used in C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/entry.lua
+2026-03-10 17:56:33.852 ERROR   Scripting (Main): [string "./Scripts/Database/db_mods.lua"]:470: attempt to index local 't' (a nil value)
+2026-03-10 17:56:33.875 INFO    Scripting (Main): PLUGINS START-------------------------------------------------
+2026-03-10 17:56:33.895 INFO    Scripting (Main): plugin: ColdWarAssetsPack unit replace BRDM-2
+2026-03-10 17:56:33.895 INFO    Scripting (Main): plugin: ColdWarAssetsPack unit replace Strela-1 9P31
+2026-03-10 17:56:33.898 INFO    Scripting (Main): plugin: Currenthill Assets Pack unit replace Mi-28N
+2026-03-10 17:56:33.898 INFO    Scripting (Main): plugin: Currenthill Assets Pack unit replace Tu-95MS
+2026-03-10 17:56:33.899 INFO    Scripting (Main): plugin: Currenthill Assets Pack unit replace T-90
+2026-03-10 17:56:33.899 INFO    Scripting (Main): plugin: Currenthill Assets Pack unit replace ALBATROS
+2026-03-10 17:56:34.306 ERROR   Scripting (Main): plugin: Vietnam Assets Pack by EightBall & Tobi unit replace vap_type63_mlrs not allowed
+2026-03-10 17:56:34.347 ERROR   Scripting (Main): DUPLICATE not allowed :weapons.nurs.Tiny Tim,	from	C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/vwv_A-1/tinytim.lua
+2026-03-10 17:56:34.374 INFO    Scripting (Main): PLUGINS DONE--------------------------------------------------
+2026-03-10 17:56:34.393 WARNING EDCORE (1256): Source coremods/aircraft/av8bna/shapes is already mounted to the same mount /models/.
+2026-03-10 17:56:34.453 ERROR   EDCORE (1256): Drivers errors while mounting coremods/aircraft/f14/liveries/f-14a-135-gr-early/.gitkeep:
+2026-03-10 17:56:34.453 ERROR   EDCORE (1256): 	ZipDriver: Failed to open zip archive coremods/aircraft/f14/liveries/f-14a-135-gr-early/.gitkeep.
+2026-03-10 17:56:34.453 ERROR   EDCORE (1256): Drivers errors while mounting coremods/aircraft/f14/liveries/f-14a-95-gr/.gitkeep:
+2026-03-10 17:56:34.453 ERROR   EDCORE (1256): 	ZipDriver: Failed to open zip archive coremods/aircraft/f14/liveries/f-14a-95-gr/.gitkeep.
+2026-03-10 17:56:35.290 WARNING EDCORE (1256): Source c:/users/dcsgoon/saved games/memphisbbq/mods/aircraft/f-22a/shapes is already mounted to the same mount /models/.
+2026-03-10 17:56:35.436 INFO    APP (Main): options.graphics =
+{
+	['volumetricLights'] = 1;
+	['AA'] = 'OFF';
+	['forestDetailsFactor'] = 1;
+	['rainDroplets'] = 0;
+	['LensEffects'] = 3;
+	['heatBlr'] = 0;
+	['anisotropy'] = 4;
+	['water'] = 2;
+	['maxfps'] = 20;
+	['motionBlurAmount'] = 1;
+	['BlurFlatShadows'] = 0;
+	['visibRange'] = 'High';
+	['lights'] = 2;
+	['shadows'] = 2;
+	['MSAA'] = 1;
+	['canopyReflections'] = 1;
+	['ScreenshotExt'] = 'jpg';
+	['render3D'] = false;
+	['clutterMaxDistance'] = 0;
+	['height'] = 768;
+	['cockpitGI'] = 1;
+	['terrainTextures'] = 'min';
+	['width'] = 1280;
+	['multiMonitorSetup'] = '1camera';
+	['outputGamma'] = 2.2;
+	['defaultFOV'] = 78;
+	['shadowTree'] = false;
+	['chimneySmokeDensity'] = 4;
+	['DLSS_PerfQuality'] = 0;
+	['SSS'] = 0;
+	['fullScreen'] = false;
+	['messagesFontScale'] = 1;
+	['flatTerrainShadows'] = 0;
+	['Scaling'] = 0.66;
+	['DOF'] = 0;
+	['clouds'] = 1;
+	['sceneryDetailsFactor'] = 1;
+	['Upscaling'] = 'OFF';
+	['Sharpening'] = 0;
+	['scaleGui'] = 1;
+	['effects'] = 3;
+	['SSLR'] = 0;
+	['secondaryShadows'] = 0;
+	['SSAO'] = 0;
+	['motionBlur'] = 0;
+	['sync'] = false;
+	['useDeferredShading'] = 1;
+	['forestDistanceFactor'] = 0.5;
+	['textures'] = 0;
+	['preloadRadius'] = 150000;
+	['civTraffic'] = '';
+};
+2026-03-10 17:56:35.559 INFO    Dispatcher (Main): Waiting for module resource mounts: 0.118s
+2026-03-10 17:56:35.561 INFO    GRAPHICSVISTA (Main): renderer: 'rendererStub.dll'
+2026-03-10 17:56:35.590 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/c-130
+2026-03-10 17:56:35.590 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/batumi_buildings
+2026-03-10 17:56:35.590 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/buildings
+2026-03-10 17:56:35.590 ERROR   EDCORE (Main): No suitable driver found to mount bazar/effects/effecttextures
+2026-03-10 17:56:35.590 ERROR   EDCORE (Main): No suitable driver found to mount bazar/effects/effectrivertga
+2026-03-10 17:56:35.590 ERROR   EDCORE (Main): No suitable driver found to mount bazar/effects/watereffects
+2026-03-10 17:56:35.591 ERROR   EDCORE (Main): No suitable driver found to mount bazar/effects/debris
+2026-03-10 17:56:35.591 ERROR   EDCORE (Main): No suitable driver found to mount bazar/effects/lut
+2026-03-10 17:56:35.594 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/old_textures
+2026-03-10 17:56:35.594 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/f-15
+2026-03-10 17:56:35.594 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/e-2d
+2026-03-10 17:56:35.594 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/f-15e
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/an-26b
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/an-30m
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/patriot
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/kc-135
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/e-3
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/il-76md
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/a-50
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/il-78m
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/uh-1
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/su-27
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/su-33
+2026-03-10 17:56:35.595 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/mig-29a
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/mig-29c
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/haf_mod
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/worldtexturesbmp3
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/worldtexturestga3
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/worldtexturestga2
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/worldtexturestga
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/worldtexturesbmp2
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/worldtexturesbmp
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/worldtexturesbmp1
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/shiptexturesbmp
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/y_final_texture
+2026-03-10 17:56:35.596 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/y2_final_texture
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/y3_final_texture
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/y4_final_texture
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/y4_fiame
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/y5_final_texture
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/y6_final_texture
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/vehicles_misc
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/a-10_weapons
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/ah-64_apache
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/gunners
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/ka-27textures
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/mi26_textures
+2026-03-10 17:56:35.597 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/uh_60_textures
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/t_textures
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/yak-40_tex
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/navy_textures
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/su-25_common_textures
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/su-25_georgian_skins
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/su-25_russian_skins
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/su-25_ukrainian_skins
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/mi-8mt
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/mig-31
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/f-18c
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/tu-22m3
+2026-03-10 17:56:35.598 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/mq-9_reaper_textures
+2026-03-10 17:56:35.599 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/su-24m
+2026-03-10 17:56:35.599 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/t-90
+2026-03-10 17:56:35.599 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/su-24mp
+2026-03-10 17:56:35.599 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/aeroweapons
+2026-03-10 17:56:35.599 ERROR   EDCORE (Main): No suitable driver found to mount fui/fonts
+2026-03-10 17:56:35.599 ERROR   EDCORE (Main): No suitable driver found to mount bazar/particleeffects/textures
+2026-03-10 17:56:35.600 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/terraincommon
+2026-03-10 17:56:35.600 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/buildings_sum
+2026-03-10 17:56:35.600 ERROR   EDCORE (Main): No suitable driver found to mount missioneditor/data/newmap/images
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/vehicles
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/merkava_mk_iv
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/heli_cargo
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/spgh_dana
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/smerch_9k58
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/aaf.zip
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/utilityobjects.zip
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/liaz_677
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/laz-695
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/old_ships
+2026-03-10 17:56:35.601 ERROR   EDCORE (Main): No suitable driver found to mount bazar/textures/avionicscommon
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/agm-65
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/kab
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/mk
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/gbu
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/rbk
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/aim-120
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/mpads_mistral
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/targeting_pods
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/r_73
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/pylons
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/fuel_tanks
+2026-03-10 17:56:35.602 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/agm_154
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/fire_bombs
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/rim
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/torpedoes
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/german_bomb_wwii
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/usa_bomb_tanks_wwii
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/rockeye
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/agm-84
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/tacan
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/agr_20
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/agm_114
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/1s91
+2026-03-10 17:56:35.603 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/2p25
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/3m9
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/ub_32
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/agm_88
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/shells
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/m26
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/rockets_grad
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/flir
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/betab500shp
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/bm-21-40
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/b-13l
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/m939
+2026-03-10 17:56:35.604 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/vr_controllers
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/kmgu
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/r-27
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/bomb_samp
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/flir_gunners
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/caponir
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/farps
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/ural-375
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/ural-apa
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/ural_4320_t
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/container_30ft
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/konteiner_red
+2026-03-10 17:56:35.605 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/pilot_textures
+2026-03-10 17:56:35.606 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/lantirn
+2026-03-10 17:56:35.606 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/prgm-5.zip
+2026-03-10 17:56:35.606 ERROR   EDCORE (Main): No suitable driver found to mount bazar/world/textures/prgm-5_p_1.zip
+2026-03-10 17:56:35.606 INFO    METASHADER (Main): Init filesystem: C
+2026-03-10 17:56:35.749 INFO    VISUALIZER (Main): SceneManagerStub initialization
+2026-03-10 17:56:35.777 INFO    INPUT (Main): created [Keyboard]
+2026-03-10 17:56:35.953 ERROR   EDOBJECTS (Main): SAB-100 already declared in shapes.txt
+2026-03-10 17:56:35.953 ERROR   EDOBJECTS (Main): Object HB_F4E_GBU15V1 with id=42 already declared in table BombTable
+2026-03-10 17:56:35.954 ERROR   EDOBJECTS (Main): Object DFT_150_GAL_A4E_EMPTY with id=3165 already declared in table ContainerTable
+2026-03-10 17:56:35.954 ERROR   EDOBJECTS (Main): Object DFT_300_GAL_A4E_EMPTY with id=3163 already declared in table ContainerTable
+2026-03-10 17:56:35.954 ERROR   EDOBJECTS (Main): Object DFT_300_GAL_A4E_LR_EMPTY with id=3164 already declared in table ContainerTable
+2026-03-10 17:56:35.954 ERROR   EDOBJECTS (Main): Object DFT_400_GAL_A4E_EMPTY with id=3162 already declared in table ContainerTable
+2026-03-10 17:56:35.954 ERROR   EDOBJECTS (Main): Object OH58D_FIM_92 with id=93 already declared in table MissileTable
+2026-03-10 17:56:35.954 ERROR   EDOBJECTS (Main): Object X_25MP with id=47 already declared in table MissileTable
+2026-03-10 17:56:36.211 ERROR   WEAPONSBASE (Main): Failed load descriptor :While loading weapons.missiles.AGM109_TV: Error while loading ./Scripts/Database/Weapons/schemes/missiles/anti_ship_missile_prog_path_stpos_ctrl.sch: Parameter not defined: controller.boost_start
+2026-03-10 17:56:40.014 ERROR   WORLDGENERAL (Main): Error: Unit [MB-339A]: Cell "NOSE_LEFT_SIDE" references an unknown cell "PITOT".
+2026-03-10 17:56:40.014 ERROR   WORLDGENERAL (Main): Error: Unit [MB-339A]: Cell "NOSE_RIGHT_SIDE" references an unknown cell "PITOT".
+2026-03-10 17:56:40.019 ERROR   WORLDGENERAL (Main): Error: Unit [B2_Spirit_block_30_V2]: Cell "NOSE_LEFT_SIDE" is linked to self.
+2026-03-10 17:56:40.021 ERROR   WORLDGENERAL (Main): Error: Unit [QF-4E]: Effect presets records are defined but empty.
+2026-03-10 17:56:40.026 ERROR   WORLDGENERAL (Main): Error: Unit [CH-47Fbl1]: Effect presets records are defined but empty.
+2026-03-10 17:56:40.030 ERROR   WORLDGENERAL (Main): Error: Unit [MB-339APAN]: Cell "NOSE_LEFT_SIDE" references an unknown cell "PITOT".
+2026-03-10 17:56:40.030 ERROR   WORLDGENERAL (Main): Error: Unit [MB-339APAN]: Cell "NOSE_RIGHT_SIDE" references an unknown cell "PITOT".
+2026-03-10 17:56:40.031 ERROR   WORLDGENERAL (Main): Error: Unit [OH58D]: Asymmetrical wing configuration found.
+2026-03-10 17:56:40.041 WARNING LOG (17172): 2 duplicate message(s) skipped.
+2026-03-10 17:56:40.041 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: Effect presets records are defined but empty.
+2026-03-10 17:56:40.042 ERROR   WORLDGENERAL (Main): AJS37 AI by Heatblur Simulations: Unexpected fires_pos index  12
+2026-03-10 17:56:40.064 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_sh2f]: Cell "WING_R_IN" references an unknown cell "WING_R_CENTER".
+2026-03-10 17:56:40.066 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_hh2d]: Cell "WING_R_IN" references an unknown cell "WING_R_CENTER".
+2026-03-10 17:56:40.081 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK83_MER_3x_AFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.081 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_2*GBU-54_SIDE_RIGHT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.081 ERROR   wInfo (Main): negative drag of payload "OH58D_Violet_Smoke_Grenade" (origin: "./CoreMods/aircraft/OH-58D/OH58D_Weapons.lua")
+2026-03-10 17:56:40.081 ERROR   wInfo (Main): negative drag of payload "{FAB-500-M54-TU}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_TALD_MER_4x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_Mk_82AIR_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_4x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_4x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "OH58D_Blue_Smoke_Grenade" (origin: "./CoreMods/aircraft/OH-58D/OH58D_Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_1x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{MAK79_MK20 1L}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_2x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative weight of payload "{LAU-7_AIM-9M_Right}" (origin: "./CoreMods/aircraft/F-4E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_M117_MER_4x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_5x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_2x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{MAK79_BDU45B 3R}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{BRU-32 CBU-99}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{B52_agm84d_tv_antiship*6}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/Loadouts/agm84d_tv_antiship.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "OH58D_Green_Smoke_Grenade" (origin: "./CoreMods/aircraft/OH-58D/OH58D_Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_3x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_3x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{BRU-32 GBU-10}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_R27ET_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.082 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_3x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{FAB-250-M54-TU}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_KH58U_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_M117_MER_4x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AIM9X_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_2*GBU-54_SIDE_LEFT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_R27ER_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{B52_MER_X_2_GBU_57_tv_gps}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/Loadouts/GBU_57_tv_gps.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{OFAB-100-120-TU}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK83_MER_2x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_5x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AIM54C_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{BRU-32 MK-84}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative weight of payload "{LAU-7_AIM-9M_Left}" (origin: "./CoreMods/aircraft/F-4E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AIM120C_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_5x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK83_MER_3x_FWD}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{B52_ROTARY_LAUNCHER_X_2_GBU_57_tv_gps}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/Loadouts/GBU_57_tv_gps.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_CBU_97_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{ROTARY_1_LAUNCHER_X_8_AGM86AG}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/WEAPONS_AG.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_3x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_GBU_12_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_R27T_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_4x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_65G_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_FAB500_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{FAB-500-M54}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_CBU_103_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK83_MER_2x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{MAK79_MK20 2L}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_5x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{ROTARY_1_LAUNCHER_X_8_agm84d_tv_antiship}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/Loadouts/agm84d_tv_antiship.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{BETAB-500M}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_3x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{BRU-42_3*GBU-38}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative weight of payload "Herc_Ammo_KMGU296AO25KO_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.083 ERROR   wInfo (Main): negative drag of payload "{IAB-500}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative weight of payload "{LAU3_WP156_TER_2_C}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/A-4E-C/Weapons/A4E_Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{ROTARY_2_LAUNCHER_X_8_AGM86AG}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/WEAPONS_AG.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_5x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_3x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{BRU-32 MK-82SE}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_5x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{MAK79_MK20 1R}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_KH29T_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{LAU_115_2xAIM-120C-7}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/f-22a/Weapons/AIM_120_C7.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_CBU_105_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "OH58D_White_Smoke_Grenade" (origin: "./CoreMods/aircraft/OH-58D/OH58D_Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AIM9P5_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative weight of payload "{LAU3_WP156_TER_3_C}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/A-4E-C/Weapons/A4E_Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_5x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative weight of payload "{B2_gbu28*4}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/Loadouts/gbu_31_gps_tv.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_BETAB500SP_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_65K_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_hydra_WP_rockets" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_GBU_31_VB_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_2*GBU-38_SIDE_RIGHT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_4x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_4x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_4x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_3x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_GBU_16_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_TALD_MER_2x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{BRU-42_2*GBU-38_LEFT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_2x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{BRU-32 BDU-45}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_3x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_5x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_GBU12_MER_2x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_3x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.084 ERROR   wInfo (Main): negative drag of payload "{FAB-500-TA}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_5x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_5x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_TALD_MER_2x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_M117_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{BRU-32 MK-82}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{FAB-250-M54}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{MAK79_BDU45B 4}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{B52_MER6_AGM86AG*6}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/WEAPONS_AG.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_FAB250_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_TALD_MER_2x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_Mk_83_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{LAU_115_2xAIM-120D-3}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/f-22a/Weapons/AIM_120_D3.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{LAU_115_2xAIM-120C-8}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/f-22a/Weapons/AIM_120_C8.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_2x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_MAGIC2_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK76_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative weight of payload "{LAU3_WP156_TER_2_L}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/A-4E-C/Weapons/A4E_Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_2*GBU-54_RIGHT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_MK20_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative weight of payload "Herc_Ammo_KMGU296AO25RT_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative weight of payload "Herc_Ammo_RBK500255PTAB105_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_RBK500255PTAB105_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{ODAB-500PM}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_RBK250PTAB25M_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_KAB500KR_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative weight of payload "Herc_Ammo_BETAB500_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_BETAB500_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_FAB100_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45SE_MER_4x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative weight of payload "Herc_Ammo_Mk_82Snake_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_Mk_82Snake_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_CBU_87_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_GBU_31_V3B_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_S530D_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_R77_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_R27R_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_R60M_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AIM120B_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AIM7M_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_TOW_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_S25L_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_S25OFM_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative weight of payload "Herc_Ammo_S24B_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_S24B_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_KH25ML_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_154C_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_84E_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_84A_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_65E_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_65H_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_65D_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{ROTARY_2_LAUNCHER_X_8_agm84d_tv_antiship}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/B2_Spirit_block_30_ V2.4.2.90/Weapons/Loadouts/agm84d_tv_antiship.lua")
+2026-03-10 17:56:40.085 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_4x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_BDU45_MER_5x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_4x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_GBU_10_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AGM_88C_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_GBU12_MER_2x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative weight of payload "{LAU3_WP156_TER_2_R}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/A-4E-C/Weapons/A4E_Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_M117_MER_4x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_RBK500PTAB1M_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_2*GBU-54_LEFT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{BRU-32 MK-82AIR}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{BETAB-500S}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_AIM9M_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "OH58D_Red_Smoke_Grenade" (origin: "./CoreMods/aircraft/OH-58D/OH58D_Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{LAU_115_2xAIM-260A}" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/f-22a/Weapons/AIM_260A.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_5x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{RN-24}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{RN-28}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{FAB-100-4}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{BRU-42_2*GBU-38_RIGHT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_3*GBU-54}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "OH58D_Yellow_Smoke_Grenade" (origin: "./CoreMods/aircraft/OH-58D/OH58D_Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{BRU-32 MK-20}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_4x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_3*GBU-38}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_Mk_84_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK81_MER_2x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_Vikhr_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_3x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_KH29L_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.086 ERROR   wInfo (Main): negative drag of payload "{FAB-500-SL}" (origin: "./CoreMods/aircraft/MiG-21bis/Entry/Aw")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_GBU_38_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{CHAP_Kh555x6}" (origin: "./CoreMods/tech/Currenthill Assets Pack/Database/Weapons/CHAP_missiles.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{MAK79_MK20 2R}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{MAK79_BDU45B 3L}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_Mk_82_bombs" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{BRU-32 GBU-24}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{BRU-32 GBU-16}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{BRU-32 GBU-12}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{BRU-32 BDU-45B}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{BRU-32 MK-83}" (origin: "./CoreMods/aircraft/F14/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK106_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_hydra_HE_rockets" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_6x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_2x}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_4x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative weight of payload "{LAU-7_AIM-9L_Left}" (origin: "./CoreMods/aircraft/F-4E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative weight of payload "{LAU-7_AIM-9L_Right}" (origin: "./CoreMods/aircraft/F-4E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "Herc_Ammo_KH25MPU_missiles" (origin: "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods/aircraft/Hercules ver 6.8.2/Hercules_Loadout.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_5x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{BRU-70A_2*GBU-38_SIDE_LEFT}" (origin: "./CoreMods/aircraft/AV8BNA/WEAPONS/AV8BNA_Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82SE_MER_3x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_5x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.087 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK20_MER_3x_RIGHT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.088 ERROR   wInfo (Main): negative drag of payload "{HB_A6E_MK82_MER_4x_LEFT}" (origin: "./CoreMods/aircraft/A-6E/Entry/Weapons.lua")
+2026-03-10 17:56:40.088 INFO    WEATHER (Main): set fog: visibility:1  thickness:300.0
+2026-03-10 17:56:40.088 INFO    WorldPlugIns (Main): Waiting for immediate load to finish...
+2026-03-10 17:56:40.121 ERROR   EDCORE (Main): Failed to load C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/tech/SouthAtlanticAssets/bin/SouthAtlantic.dll: (127) The specified procedure could not be found.
+2026-03-10 17:56:40.122 INFO    WorldPlugIns (Main): loading "South_Atlantic_Assets": 0.033
+2026-03-10 17:56:40.150 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/A-6E/bin/HeatblurCore.dll
+2026-03-10 17:56:40.183 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/A-6E/bin/HeatblurComponents.dll
+2026-03-10 17:56:40.214 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/A-6E/bin/HeatblurDCSBase.dll
+2026-03-10 17:56:40.241 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/A-6E/bin/A-6E-AI.dll
+2026-03-10 17:56:40.242 INFO    WorldPlugIns (Main): loading "A-6E AI by Heatblur Simulations": 0.120
+2026-03-10 17:56:40.269 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/AV8BNA/bin/AV8B_AI.dll
+2026-03-10 17:56:40.270 INFO    WorldPlugIns (Main): loading "AV-8B N/A AI by RAZBAM Sims": 0.027
+2026-03-10 17:56:40.297 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/C-101/bin/C101Core.dll
+2026-03-10 17:56:40.299 INFO    WorldPlugIns (Main): loading "C-101 Aviojet by AvioDev": 0.028
+2026-03-10 17:56:40.332 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/C130J/bin/C130J_Sounder.dll
+2026-03-10 17:56:40.333 INFO    WorldPlugIns (Main): loading "C-130J AI": 0.034
+2026-03-10 17:56:40.365 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/ChinaAssetPack/bin/CAP_AI.dll
+2026-03-10 17:56:40.397 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/ChinaAssetPack/bin/JF-17_AI.dll
+2026-03-10 17:56:40.398 INFO    WorldPlugIns (Main): loading "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics": 0.064
+2026-03-10 17:56:40.425 INFO    CE2_AI (Main): Loading CE AI
+2026-03-10 17:56:40.425 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/Christen Eagle II/bin/CE2_AI.dll
+2026-03-10 17:56:40.426 INFO    WorldPlugIns (Main): loading "Christen Eagle II AI by Magnitude 3 LLC": 0.028
+2026-03-10 17:56:40.454 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F-15E/bin/F15E_AI.dll
+2026-03-10 17:56:40.455 INFO    WorldPlugIns (Main): loading "F-15E AI by RAZBAM": 0.029
+2026-03-10 17:56:40.460 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F-4E/bin/HeatblurCore.dll
+2026-03-10 17:56:40.465 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F-4E/bin/HeatblurComponents.dll
+2026-03-10 17:56:40.469 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F-4E/bin/HeatblurDCSBase.dll
+2026-03-10 17:56:40.497 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F-4E/bin/F-4E-AI.dll
+2026-03-10 17:56:40.498 INFO    WorldPlugIns (Main): loading "F-4E AI by Heatblur Simulations": 0.043
+2026-03-10 17:56:40.503 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F14/bin/HeatblurCore.dll
+2026-03-10 17:56:40.507 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F14/bin/HeatblurComponents.dll
+2026-03-10 17:56:40.511 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F14/bin/HeatblurDCSBase.dll
+2026-03-10 17:56:40.540 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F14/bin/F14-AI.dll
+2026-03-10 17:56:40.541 INFO    WorldPlugIns (Main): loading "F-14B AI by Heatblur Simulations": 0.043
+2026-03-10 17:56:40.570 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/F4U-1D/bin/F4U_AI.dll
+2026-03-10 17:56:40.571 INFO    WorldPlugIns (Main): loading "F4U-1D AI by Magnitude 3 LLC": 0.030
+2026-03-10 17:56:40.601 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/M-2000C/bin/M2KC_AI.dll
+2026-03-10 17:56:40.602 INFO    WorldPlugIns (Main): loading "M-2000C AI by RAZBAM Sims": 0.030
+2026-03-10 17:56:40.632 INFO    MiG21_AI (Main): Loading Mig21 AI
+2026-03-10 17:56:40.632 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/MiG-21bis/bin/MiG21_AI.dll
+2026-03-10 17:56:40.633 INFO    WorldPlugIns (Main): loading "MiG-21Bis AI by Magnitude 3 LLC": 0.030
+2026-03-10 17:56:40.665 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/Mirage-F1/bin/MirageF1Core.dll
+2026-03-10 17:56:40.665 INFO    WorldPlugIns (Main): loading "Mirage F1 Assets by Aerges": 0.032
+2026-03-10 17:56:40.698 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/OH-58D/bin/OH58D_AI.dll
+2026-03-10 17:56:40.699 INFO    WorldPlugIns (Main): loading "OH58D AI by Polychop-Simulations": 0.033
+2026-03-10 17:56:40.727 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/aircraft/SA342/bin/SA342_ai.dll
+2026-03-10 17:56:40.728 INFO    WorldPlugIns (Main): loading "SA342 AI by Polychop-Simulations": 0.029
+2026-03-10 17:56:40.757 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/services/CaptoGlove/bin/edCaptoGlove.dll
+2026-03-10 17:56:40.758 INFO    WorldPlugIns (Main): loading "CaptoGloveSupport": 0.030
+2026-03-10 17:56:40.859 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/services/LeapMotion/bin/edLeapMotion.dll
+2026-03-10 17:56:40.860 INFO    WorldPlugIns (Main): loading "LeapMotionSupport": 0.101
+2026-03-10 17:56:40.932 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/services/SensoryxVRFree/bin/edSensoryxVRFree.dll
+2026-03-10 17:56:40.932 INFO    WorldPlugIns (Main): loading "SensoryxVRFreeSupport": 0.072
+2026-03-10 17:56:41.037 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/services/VoiceChat/bin/VoiceChat.dll
+2026-03-10 17:56:41.038 INFO    WorldPlugIns (Main): loading "VoiceChat": 0.105
+2026-03-10 17:56:41.070 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/CoreMods/services/jsAvionics/bin/jsAvionics.dll
+2026-03-10 17:56:41.072 INFO    WorldPlugIns (Main): loading "jsAvionics": 0.033
+2026-03-10 17:56:42.072 INFO    EDCORE (Main): Loaded C:/Program Files/Eagle Dynamics/DCS World Server/Mods/tech/Supercarrier/bin/edSupercarrier.dll
+2026-03-10 17:56:42.072 INFO    WorldPlugIns (Main): loading "Supercarrier": 1.000
+2026-03-10 17:56:42.557 INFO    EDCORE (Main): Loaded C:/Users/DCSgoon/Saved Games/MemphisBBQ/Mods/aircraft/uh60l/bin/UH60L.dll
+2026-03-10 17:56:42.558 INFO    WorldPlugIns (Main): loading "UH-60L": 0.485
+2026-03-10 17:56:42.562 INFO    EDCORE (Main): Loaded C:/Users/DCSgoon/Saved Games/MemphisBBQ/Mods/services/DCS-SRS/bin/srs.dll
+2026-03-10 17:56:42.563 INFO    WorldPlugIns (Main): loading "DCS-SRS": 0.005
+2026-03-10 17:56:42.563 INFO    WorldPlugIns (Main): Immediate load done.
+2026-03-10 17:56:42.586 INFO    DXGUI_WIN_ADAPTER (Main): resize main window to [1024, 720]
+2026-03-10 17:56:42.589 INFO    Dispatcher (Main): Waiting for module resource mounts: 0.000s
+2026-03-10 17:56:46.663 INFO    ASYNCNET (Main): No UPNP devices found.
+2026-03-10 17:56:46.663 INFO    ASYNCNET (Main): Registering HTTP control interface as 50.116.44.155:8090 (port is assumed to be open)
+2026-03-10 17:56:46.664 INFO    EDCORE (Main): (dDispatcher)enterToState_:1
+2026-03-10 17:56:50.297 INFO    APP (Main): Loaded C:\Program Files\Eagle Dynamics\DCS World Server\Scripts\Hooks\common.lua
+2026-03-10 17:56:50.307 INFO    APP (Main): Loaded C:\Program Files\Eagle Dynamics\DCS World Server\Scripts\Hooks\multiplayerCoalitionBlocker.lua
+2026-03-10 17:56:50.317 INFO    APP (Main): Loaded C:\Program Files\Eagle Dynamics\DCS World Server\Scripts\Hooks\multislot.lua
+2026-03-10 17:56:50.323 INFO    APP (Main): Loaded C:\Program Files\Eagle Dynamics\DCS World Server\Scripts\Hooks\voicechat.lua
+2026-03-10 17:56:50.335 INFO    APP (Main): Loaded C:\Program Files\Eagle Dynamics\DCS World Server\Scripts\Hooks\webGUI.lua
+2026-03-10 17:56:50.353 INFO    APP (Main): Loaded C:\Program Files\Eagle Dynamics\DCS World Server\Scripts\Hooks\webRTCwebSocket.lua
+2026-03-10 17:56:51.150 INFO    LuaNET (Main): Loading - DCS-SRS GameGUI - Ciribob: 2.1.1.0
+2026-03-10 17:56:51.174 INFO    LuaNET (Main): Loaded - DCS-SRS GameGUI - Ciribob: 2.1.1.0
+2026-03-10 17:56:51.188 INFO    LuaNET (Main): Loading - DCS-SRS Overlay GameGUI - Ciribob: 2.1.1.0 
+2026-03-10 17:56:51.188 INFO    LuaNET (Main): Loaded - DCS-SRS Overlay GameGUI - Ciribob: 2.1.1.0 
+2026-03-10 17:56:51.188 INFO    APP (Main): Loaded C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts\Hooks\DCS-SRS-hook.lua
+2026-03-10 17:56:51.199 INFO    LuaNET (Main): Loaded - SIMPLE SLOT BLOCK v1.3 by Ciribob
+2026-03-10 17:56:51.199 INFO    APP (Main): Loaded C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts\Hooks\SimpleSlotBlockGameGUI.lua
+2026-03-10 17:56:51.211 INFO    TACVIEW.GUI.LUA (Main): Starting [C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts\Hooks\TacviewGameGUI.lua]
+2026-03-10 17:56:51.211 INFO    TACVIEW.GUI.LUA (Main): Loading C++ flight data recorder from [C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods\tech\Tacview\bin\]
+2026-03-10 17:56:51.213 INFO    TACVIEW.GUI.LUA (Main): Tacview 1.9.4.200 C++ flight data recorder successfully loaded.
+2026-03-10 17:56:51.213 INFO    APP (Main): Loaded C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts\Hooks\TacviewGameGUI.lua
+2026-03-10 17:56:51.224 INFO    APP (Main): Loaded C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts\Hooks\bhHook.lua
+2026-03-10 17:56:51.236 INFO    APP (Main): Loaded C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts\Hooks\dcs_agent_hook.lua
+2026-03-10 17:56:51.236 INFO    Dispatcher (Main): //=== END OF INIT ======================================//
+2026-03-10 17:56:51.259 INFO    WORLDGENERAL (Main): loading mission from: "C:\Users\DCSgoon\Saved Games\Active Missions\Vietguam3C.miz"
+2026-03-10 17:56:51.447 INFO    ASYNCNET (Main): server has started
+2026-03-10 17:56:55.495 INFO    ASYNCNET (Main): No UPNP devices found.
+2026-03-10 17:56:55.495 INFO    ASYNCNET (Main): Listening on port 10309
+2026-03-10 17:56:55.497 INFO    ASYNCNET (Main): Registering server as 50.116.44.155:10309 (port is assumed to be open)
+2026-03-10 17:56:55.497 INFO    Dispatcher (Main): loadMission C:\Users\DCSgoon\Saved Games\Active Missions\Vietguam3C.miz
+2026-03-10 17:56:55.497 INFO    WORLDGENERAL (Main): loading mission from: "C:\Users\DCSgoon\Saved Games\Active Missions\Vietguam3C.miz"
+2026-03-10 17:56:55.608 INFO    APP (Main): use_xRay: yes
+2026-03-10 17:56:55.608 INFO    APP (Main): netfm_enable_coeff_switching: yes
+2026-03-10 17:56:55.988 INFO    Dispatcher (Main): Terrain theatre MarianaIslands
+2026-03-10 17:56:55.990 INFO    ASYNCNET (Main): Loading mission: "C:\Users\DCSgoon\Saved Games\Active Missions\Vietguam3C.miz"
+2026-03-10 17:56:55.990 INFO    ASYNCNET (Main): Initial ModelTime: 0.000000
+2026-03-10 17:56:55.990 INFO    EDCORE (Main): (dDispatcher)enterToState_:2
+2026-03-10 17:56:56.020 INFO    TACVIEW.DLL (Main): Starting [C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods\tech\Tacview\bin\tacview.dll]
+2026-03-10 17:56:56.020 INFO    TACVIEW.DLL (Main): Tacview Flight Data Recorder 1.9.4.200 Loaded.
+2026-03-10 17:56:56.020 INFO    TACVIEW.DLL (Main): Config={tacviewModuleEnabled=1, tacviewFlightDataRecordingEnabled=1, tacviewSinglePlayerFlights=2, tacviewMultiplayerFlightsAsClient=2, tacviewMultiplayerFlightsAsHost=2, tacviewBookmarkShortcut=0, tacviewAutoDiscardFlights=10, tacviewDebugMode=0, tacviewTerrainExport=0, tacviewPlaybackDelay=600, tacviewRealTimeTelemetryEnabled=1, tacviewRealTimeTelemetryPort=42678, tacviewRealTimeTelemetryPassword="", tacviewRemoteControlEnabled=0, tacviewRemoteControlPort=42679, tacviewRemoteControlPassword="", tacviewExportPath=""}
+2026-03-10 17:56:56.020 INFO    TACVIEW.DLL (Main): Running as the host of a multiplayer session.
+2026-03-10 17:56:56.020 INFO    TACVIEW.DLL (Main): Tacview is set to [Record All Available Data]
+2026-03-10 17:56:56.020 INFO    TACVIEW.DLL (Main): Export path: [C:\Users\DCSgoon\Documents\Tacview\]
+2026-03-10 17:56:56.021 INFO    UIBASERENDERER (Main): Cannot load font []!
+2026-03-10 17:56:56.021 INFO    UIBASERENDERER (Main): Cannot create font [] size 12!
+2026-03-10 17:56:56.022 INFO    UIBASERENDERER (Main): Cannot create font [] size 13!
+2026-03-10 17:56:56.022 INFO    UIBASERENDERER (Main): Cannot create font [] size 14!
+2026-03-10 17:56:56.059 INFO    EDCORE (Main): (dDispatcher)enterToState_:3
+2026-03-10 17:56:56.075 INFO    EDCORE (Main): (dDispatcher)enterToState_:4
+2026-03-10 17:56:56.075 INFO    Dispatcher (Main): Start
+2026-03-10 17:56:56.075 WARNING Dispatcher (Main): Track Recording Disabled !!!
+2026-03-10 17:56:56.075 INFO    ASYNCNET (Main): state=ssLoading
+2026-03-10 17:56:56.079 INFO    Dispatcher (Main): Terrain theatre MarianaIslands
+2026-03-10 17:56:56.079 INFO    Dispatcher (Main): load terrain from ./Mods/terrains/MarianaIslands\terrain.cfg.lua
+2026-03-10 17:56:56.092 INFO    SECURITYCONTROL (Main): Loaded ./Mods/terrains/MarianaIslands\terrain.cfg.lua.pak.crypt
+2026-03-10 17:56:56.093 INFO    TERRAIN (Main): lSystem::load(./Mods/terrains/MarianaIslands\terrain.cfg.lua)
+2026-03-10 17:56:56.093 INFO    TERRAIN (Main): lSystem::openSession(./Mods/terrains/MarianaIslands\terrain.cfg.lua)
+2026-03-10 17:56:56.093 INFO    TERRAIN (Main): lSystem::exit()
+2026-03-10 17:56:56.093 INFO    TERRAIN (Main): lSystem::CleanScenes()
+2026-03-10 17:56:56.093 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 13
+2026-03-10 17:56:56.093 INFO    INTER (Main): ITerrainEntryPoint::close()
+2026-03-10 17:56:56.093 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:56:56.093 INFO    INTER (Main): ITerrainEntryPoint::openTerrain()
+2026-03-10 17:56:56.095 INFO    INTER (Main): ITerrainEntryPoint: call createITerrain()
+2026-03-10 17:56:56.095 INFO    EDTERRAIN4 (Main): Open terrain cfg "./Mods/terrains/MarianaIslands\terrain.cfg.lua"
+2026-03-10 17:56:56.097 INFO    EDTERRAIN4 (Main): TERRAIN_REVISION = 9698
+2026-03-10 17:56:56.097 INFO    EDTERRAIN4 (Main): Build date: 
+2026-03-10 17:56:56.097 INFO    EDTERRAIN4 (Main): Texture quality: "min"
+2026-03-10 17:56:56.097 INFO    EDTERRAIN4 (Main): Language: "en"
+2026-03-10 17:56:56.374 INFO    EDCORE (Main): 0.272 s  terrain references
+2026-03-10 17:56:56.374 INFO    EDCORE (Main): 0.000 s  terrain models
+2026-03-10 17:56:56.374 INFO    EDCORE (Main): 0.000 s  terrain assets
+2026-03-10 17:56:56.481 INFO    EDCORE (Main): 0.107 s  terrain assets2
+2026-03-10 17:56:56.569 INFO    EDCORE (Main): 0.088 s  terrain landfile
+2026-03-10 17:56:56.580 INFO    EDCORE (Main): 0.011 s  terrain surfaceTile
+2026-03-10 17:56:56.580 INFO    EDTERRAIN4 (Main): switchTextures (season=1, minTexture=true)
+2026-03-10 17:56:56.581 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/fabric.min.zip
+2026-03-10 17:56:56.582 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/fabric.mr.min.zip
+2026-03-10 17:56:56.582 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/fabric.nm.min.zip
+2026-03-10 17:56:56.582 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/fabric.si.min.zip
+2026-03-10 17:56:56.583 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/airfieldslights/airfieldslights.texture.min.zip
+2026-03-10 17:56:56.583 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/airfieldslightseffects/airfieldslightseffects.texture.zip
+2026-03-10 17:56:56.583 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/airfieldstabs/airfieldstabs.texture.zip
+2026-03-10 17:56:56.583 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/blockobjects/blockobjects.texture.min.zip
+2026-03-10 17:56:56.583 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/bridges/bridges.texture.min.zip
+2026-03-10 17:56:56.583 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/communication/communication.texture.min.zip
+2026-03-10 17:56:56.583 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/destructiondetails/destructiondetails.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/destructionmodels/destructionmodels.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/environment/environment.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/housedetails/housedetails.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/illumination/illumination.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/industrial/industrial.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/misc/misc.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/roadsideobjects/roadsideobjects.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/stones/stones.texture.min.zip
+2026-03-10 17:56:56.584 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/unique_guam/unique_guam.texture.min.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/unique_rota/unique_rota.texture.min.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/unique_saipan/unique_saipan.texture.min.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/unique_tinian/unique_tinian.texture.min.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/vehicles/vehicles.texture.min.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/models/vessels/vessels.texture.min.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/assets/assetstextures.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/rastercharts/rastercharts.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/closeupbasecolor.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/closeuptextures.min.zip
+2026-03-10 17:56:56.585 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/closeupmetalnessroughnesstextures.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/closeupnormalmaptextures.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/airfieldtextures.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/breakingwaves.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/fields.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/map.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/palettes.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/rivers_and_lakes.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/roads_mi.min.zip
+2026-03-10 17:56:56.586 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/shorelines_mi.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/surface_static_textures.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/taxiwaystextures.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/towns.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/banyan.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/burfordholly_shrubsingle.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/coconutpalm.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/cynometra.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/datepalm.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/guaiacum.min.zip
+2026-03-10 17:56:56.587 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/hibiscus.min.zip
+2026-03-10 17:56:56.588 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/leucaena.min.zip
+2026-03-10 17:56:56.588 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/pisonia.min.zip
+2026-03-10 17:56:56.588 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/plumeria.min.zip
+2026-03-10 17:56:56.588 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/shrubs.min.zip
+2026-03-10 17:56:56.588 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/tallgrass.min.zip
+2026-03-10 17:56:56.588 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/vfstextures/tallgrasslod.min.zip
+2026-03-10 17:56:56.588 ERROR   EDCORE (Main): No suitable driver found to mount mods/terrains/marianaislands/assets/assetstextures.summer.zip
+2026-03-10 17:56:56.588 INFO    EDCORE (Main): 0.008 s  terrain vfstextures
+2026-03-10 17:56:56.603 INFO    EDCORE (Main): 0.015 s  terrain scene
+2026-03-10 17:56:56.603 INFO    EDCORE (Main): 0.000 s  terrain roaddetails
+2026-03-10 17:56:56.603 INFO    EDCORE (Main): 0.000 s  terrain forest
+2026-03-10 17:56:56.683 INFO    EDCORE (Main): 0.079 s  terrain routes
+2026-03-10 17:56:56.683 INFO    EDCORE (Main): 0.000 s  terrain surfacedetails
+2026-03-10 17:56:56.683 INFO    EDCORE (Main): 0.000 s  terrain blocks
+2026-03-10 17:56:56.692 INFO    EDCORE (Main): 0.000 s  terrain references
+2026-03-10 17:56:57.305 INFO    EDCORE (Main): 0.623 s  terrain superficials
+2026-03-10 17:56:57.329 INFO    EDCORE (Main): 0.024 s  terrain lma
+2026-03-10 17:56:57.329 INFO    EDCORE (Main): 0.000 s  terrain vectordatasettings
+2026-03-10 17:56:58.086 INFO    EDCORE (Main): 0.757 s  terrain navgraph
+2026-03-10 17:56:58.086 INFO    EDCORE (Main): 0.000 s  terrain vti
+2026-03-10 17:56:58.280 INFO    EDTERRAIN4 (Main): terrain time: 2.177345 s
+2026-03-10 17:56:58.433 ERROR   EDOBJECTS (Main): Destruction shape not found HOUSEHOLD_BUILDING_CRASH
+2026-03-10 17:56:58.433 INFO    TERRAIN (Main): lSystem::InitScenes()
+2026-03-10 17:56:58.435 INFO    EDTERRAIN4 (Main): ITerrainContextImpl4::setTrafficDecimation(0)
+2026-03-10 17:56:58.435 INFO    EDTERRAIN4 (Main): ITerrainContextImpl4::setDate( day=1, month=6)
+2026-03-10 17:56:58.435 INFO    EDTERRAIN4 (Main): lTerraDispatchImpl::setDate( day=1, month=6)
+2026-03-10 17:56:58.436 INFO    EDTERRAIN4 (Main): ITerrainContextImpl4::setTextureMode(full=0)
+2026-03-10 17:56:58.438 INFO    EDTERRAIN4 (20000): ITerrainContextImpl4::setTrafficDecimation(0)
+2026-03-10 17:56:58.438 INFO    EDTERRAIN4 (20000): ITerrainContextImpl4::setDate( day=1, month=6)
+2026-03-10 17:56:58.438 INFO    EDTERRAIN4 (20000): ITerrainContextImpl4::setTextureMode(full=0)
+2026-03-10 17:56:58.443 INFO    EDTERRAIN4 (17716): ITerrainContextImpl4::setTrafficDecimation(0)
+2026-03-10 17:56:58.443 INFO    EDTERRAIN4 (17716): ITerrainContextImpl4::setDate( day=1, month=6)
+2026-03-10 17:56:58.443 INFO    EDTERRAIN4 (17716): ITerrainContextImpl4::setTextureMode(full=0)
+2026-03-10 17:56:58.447 INFO    EDTERRAIN4 (21824): ITerrainContextImpl4::setTrafficDecimation(0)
+2026-03-10 17:56:58.447 INFO    EDTERRAIN4 (21824): ITerrainContextImpl4::setDate( day=1, month=6)
+2026-03-10 17:56:58.447 INFO    EDTERRAIN4 (21824): ITerrainContextImpl4::setTextureMode(full=0)
+2026-03-10 17:56:58.452 INFO    EDTERRAIN4 (19872): ITerrainContextImpl4::setTrafficDecimation(0)
+2026-03-10 17:56:58.452 INFO    EDTERRAIN4 (19872): ITerrainContextImpl4::setDate( day=1, month=6)
+2026-03-10 17:56:58.452 INFO    EDTERRAIN4 (19872): ITerrainContextImpl4::setTextureMode(full=0)
+2026-03-10 17:56:58.458 INFO    Dispatcher (Main): load terrain done
+2026-03-10 17:56:58.471 INFO    WEATHER (Main): set fog: visibility:1  thickness:300.0
+2026-03-10 17:56:58.471 WARNING GRAPHICSCORE (Main): already registered Renderer callback
+2026-03-10 17:56:58.471 INFO    WEATHER (Main): set fog: visibility:50000  thickness:0.0
+2026-03-10 17:56:58.471 ERROR   WEATHER (Main): fog animation key times must be increasing, animation disabled
+2026-03-10 17:56:58.471 ERROR   WEATHER (Main): Failed assert `false`
+2026-03-10 17:56:58.471 INFO    WEATHER (Main): reset fog animation
+2026-03-10 17:56:58.880 INFO    Dispatcher (Main): initial random seed = 5419181
+2026-03-10 17:56:58.880 INFO    Dispatcher (Main): apply random seed = 5419181
+2026-03-10 17:56:58.895 INFO    WORLDGENERAL (Main): load Scripts/World/GPS_GNSS.lua
+2026-03-10 17:56:58.951 INFO    WORLDGENERAL (Main): load Config/View/SnapViewsDefault.lua
+2026-03-10 17:56:58.960 INFO    WORLDGENERAL (Main): load Config/View/View.lua
+2026-03-10 17:56:58.968 INFO    WORLDGENERAL (Main): load Config/View/Server.lua
+2026-03-10 17:56:59.239 INFO    UIBASERENDERER (Main): Cannot create font [] size 16!
+2026-03-10 17:56:59.323 INFO    UIBASERENDERER (Main): Cannot load font [C:\Program Files\Eagle Dynamics\DCS World Server\dxgui\skins\fonts\]!
+2026-03-10 17:56:59.323 INFO    UIBASERENDERER (Main): Cannot create font [C:\Program Files\Eagle Dynamics\DCS World Server\dxgui\skins\fonts\] size 0!
+2026-03-10 17:56:59.931 WARNING FLIGHT (Main): No taxiroad found on Olf Orote from 0 to 4
+2026-03-10 17:56:59.931 WARNING FLIGHT (Main): No taxiroad found on Olf Orote from 1 to 4
+2026-03-10 17:56:59.931 WARNING FLIGHT (Main): No taxiroad found on Olf Orote from 2 to 4
+2026-03-10 17:56:59.932 WARNING FLIGHT (Main): No taxiroad found on Olf Orote from 3 to 4
+2026-03-10 17:56:59.932 ERROR   FLIGHT (Main): INVALID ATC Olf Orote
+2026-03-10 17:56:59.974 WARNING FLIGHT (Main): No taxiroad found on Pagan Airstrip from 0 to 3
+2026-03-10 17:56:59.974 WARNING FLIGHT (Main): No taxiroad found on Pagan Airstrip from 1 to 3
+2026-03-10 17:56:59.974 WARNING FLIGHT (Main): No taxiroad found on Pagan Airstrip from 2 to 3
+2026-03-10 17:56:59.974 ERROR   FLIGHT (Main): INVALID ATC Pagan Airstrip
+2026-03-10 17:56:59.981 ERROR   FLIGHT (Main): INVALID ATC North West Field
+2026-03-10 17:57:00.096 INFO    APP (Main): MissionSpawn:spawnShips 81
+2026-03-10 17:57:00.383 INFO    APP (Main): MissionSpawn:spawnShips 17
+2026-03-10 17:57:00.385 INFO    APP (Main): MissionSpawn:spawnShips 2
+2026-03-10 17:57:00.411 ERROR   wWeaponSystemManager (Main): rangeFindingTarget not defined!! vap_us_seafloat
+2026-03-10 17:57:00.474 WARNING LOG (17172): 2 duplicate message(s) skipped.
+2026-03-10 17:57:00.474 ERROR   WEAPONS (Main): Invalid connector name (Gun_Point_lha_02): unit type = LHA_Tarawa, ws id=4, ln id=1, br id=1
+2026-03-10 17:57:00.661 ERROR   ED_SOUND (Main): source_add(host:-1, proto:Ships\Carrier_Elevator): invalid host
+2026-03-10 17:57:00.740 WARNING LOG (17172): 6 duplicate message(s) skipped.
+2026-03-10 17:57:00.740 ERROR   wWeaponSystem (Main): Not connector nor position specified for WS!! Unit:USS Knox, WS:3
+2026-03-10 17:57:00.740 ERROR   wWeaponSystem (Main): invalid LN[2] in WS[3] for host wstype=e0c03
+2026-03-10 17:57:00.773 ERROR   wWeaponSystem (Main): Not connector nor position specified for WS!! Unit:USS Knox, WS:3
+2026-03-10 17:57:00.773 ERROR   wWeaponSystem (Main): invalid LN[2] in WS[3] for host wstype=e0c03
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_NOSE_R_01. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_NOSE_R_02. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_CENTER_R_01. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_CENTER_R_02. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_BACK_R. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_NOSE_L_01. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_NOSE_L_02. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_CENTER_L_01. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_CENTER_L_02. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_BACK_L. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_PALUBA_NOSE. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_PALUBA_MIDLE_01. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_PALUBA_MIDLE_02. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_PALUBA_BACK_01. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_PALUBA_BACK_02. Unit type: Forrestal
+2026-03-10 17:57:00.819 ERROR   wWeaponSystemManager (Main): Can't get the fire position connector FIRE_RUBKA. Unit type: Forrestal
+2026-03-10 17:57:00.820 ERROR   wWeaponSystem (Main): invalid connector CENTER_RADAR_10 for unit Forrestal
+2026-03-10 17:57:00.820 ERROR   wWeaponSystem (Main): invalid connector CENTER_RADAR_11 for unit Forrestal
+2026-03-10 17:57:00.820 ERROR   wWeaponSystem (Main): invalid connector CENTER_RADAR_12 for unit Forrestal
+2026-03-10 17:57:00.820 ERROR   wWeaponSystem (Main): invalid connector CENTER_RADAR_13 for unit Forrestal
+2026-03-10 17:57:00.851 ERROR   wWeaponSystem (Main): Not connector nor position specified for WS!! Unit:USS Maddox, WS:14
+2026-03-10 17:57:00.851 ERROR   WEAPONS (Main): Invalid connector name (TPO_03): unit type = USS Maddox, ws id=14, ln id=1, br id=3
+2026-03-10 17:57:00.851 ERROR   WEAPONS (Main): Invalid connector name (TPO_04): unit type = USS Maddox, ws id=14, ln id=1, br id=4
+2026-03-10 17:57:00.851 ERROR   wWeaponSystem (Main): invalid connector CENTER_TURRET_07 for unit USS Maddox
+2026-03-10 17:57:00.851 ERROR   wWeaponSystem (Main): invalid connector CENTER_TURRET_08 for unit USS Maddox
+2026-03-10 17:57:00.851 ERROR   wWeaponSystem (Main): invalid connector CENTER_TURRET_09 for unit USS Maddox
+2026-03-10 17:57:00.851 ERROR   wWeaponSystem (Main): invalid connector CENTER_TURRET_10 for unit USS Maddox
+2026-03-10 17:57:00.888 ERROR   ED_SOUND (Main): source_add(host:-1, proto:Ships\Carrier_Elevator): invalid host
+2026-03-10 17:57:00.946 WARNING LOG (17172): 2 duplicate message(s) skipped.
+2026-03-10 17:57:00.946 ERROR   wWeaponSystem (Main): Not connector nor position specified for WS!! Unit:USS Forrest Sherman, WS:6
+2026-03-10 17:57:00.949 ERROR   WEAPONS (Main): Invalid connector name (Gun_Point_lha_02): unit type = LHA_Tarawa, ws id=4, ln id=1, br id=1
+2026-03-10 17:57:01.105 INFO    ANIMATOR (Main): load_basic() started
+2026-03-10 17:57:01.125 ERROR   EDCORE (Main): Can't open file: /animations/typegl.anim.
+2026-03-10 17:57:01.166 WARNING RENDERERSTUB (21168): Static mode not implemented yet for structured buffer
+2026-03-10 17:57:01.167 WARNING LOG (17172): 4 duplicate message(s) skipped.
+2026-03-10 17:57:01.167 ERROR   EDCORE (Main): Can't open file: /animations/typegr_old.anim.
+2026-03-10 17:57:01.210 WARNING RENDERERSTUB (16684): Static mode not implemented yet for structured buffer
+2026-03-10 17:57:01.264 WARNING LOG (17172): 9 duplicate message(s) skipped.
+2026-03-10 17:57:01.264 ERROR   EDCORE (Main): Can't open file: /animations/typegl_old.anim.
+2026-03-10 17:57:01.322 ERROR   ANIMATOR (4000): node 'index_metacarpal' not found in skeleton
+2026-03-10 17:57:01.322 ERROR   ANIMATOR (4000): node 'index_tip' not found in skeleton
+2026-03-10 17:57:01.322 ERROR   ANIMATOR (4000): node 'middle_metacarpal' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'middle_tip' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'pinky_metacarpal' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'pinky_tip' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'ring_metacarpal' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'ring_tip' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'thumb_metacarpal' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'thumb_tip' not found in skeleton
+2026-03-10 17:57:01.323 ERROR   ANIMATOR (4000): node 'wrist' not found in skeleton
+2026-03-10 17:57:01.323 WARNING RENDERERSTUB (18896): Static mode not implemented yet for structured buffer
+2026-03-10 17:57:01.323 WARNING LOG (17172): 4 duplicate message(s) skipped.
+2026-03-10 17:57:01.323 ERROR   EDCORE (Main): Can't open file: /animations/typev.anim.
+2026-03-10 17:57:01.357 ERROR   ANIMATOR (1716): node '___conn_hand_L' not found in skeleton
+2026-03-10 17:57:01.357 ERROR   ANIMATOR (1716): node '___conn_hand_R' not found in skeleton
+2026-03-10 17:57:01.517 INFO    ANIMATOR (Main): Loading graphs:
+2026-03-10 17:57:01.606 WARNING RENDERERSTUB (20004): Static mode not implemented yet for structured buffer
+2026-03-10 17:57:01.607 WARNING LOG (17172): 4 duplicate message(s) skipped.
+2026-03-10 17:57:01.607 ERROR   EDCORE (Main): Can't open file: /animations/typegr.anim.
+2026-03-10 17:57:01.632 WARNING RENDERERSTUB (16684): Static mode not implemented yet for structured buffer
+2026-03-10 17:57:01.632 WARNING LOG (17172): 4 duplicate message(s) skipped.
+2026-03-10 17:57:01.632 INFO    ANIMATOR (Main): load_basic() ended
+2026-03-10 17:57:01.632 INFO    ANIMATOR (Main): load_main() started
+2026-03-10 17:57:01.633 WARNING RENDERERSTUB (Main): Static mode not implemented yet for structured buffer
+2026-03-10 17:57:01.660 WARNING LOG (17172): 4 duplicate message(s) skipped.
+2026-03-10 17:57:01.660 INFO    ANIMATOR (Main): load_main() ended
+2026-03-10 17:57:02.195 ERROR   wWeaponSystemManager (Main): rangeFindingTarget not defined!! vap_us_hooch_closed
+2026-03-10 17:57:02.324 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:02.324 INFO    APP (Main): MissionSpawn:initScript
+2026-03-10 17:57:02.324 INFO    APP (Main): MissionSpawn:spawnCoalition neutrals
+2026-03-10 17:57:02.324 INFO    APP (Main): MissionSpawn:spawnCoalition red
+2026-03-10 17:57:02.324 INFO    APP (Main): MissionSpawn:spawnPlanes 81
+2026-03-10 17:57:02.543 ERROR   WORLDGENERAL (Main): Error: Unit [MiG-21Bis]: No cell for property records MTG_L_BOTTOM MTG_R_BOTTOM CELL#137 CELL#138 CELL#139 CELL#140.
+2026-03-10 17:57:02.543 ERROR   APP (Main): Error: Unit [MiG-21Bis]: Corrupt damage model.
+2026-03-10 17:57:02.630 ERROR   NGMODEL (21188): Can't load lod ptb-800-mig21-collision.edm of model ptb-800-mig21. Reason: More distant lod must not have more arguments than closer! 0 < 1 in ptb-800-mig21-collision.edm ptb-800-mig21
+2026-03-10 17:57:02.957 ERROR   APP (Main): Error: Unit [MiG-21Bis]: Corrupt damage model.
+2026-03-10 17:57:02.983 WARNING LOG (17172): 2 duplicate message(s) skipped.
+2026-03-10 17:57:02.983 INFO    APP (Main): MissionSpawn:spawnHelicopters 81
+2026-03-10 17:57:03.188 ERROR   WORLDGENERAL (Main): Error: Unit [Mi-8MT]: No property record for cell "TAIL_ROTOR".
+2026-03-10 17:57:03.188 ERROR   WORLDGENERAL (Main): Error: Unit [Mi-8MT]: No property record for segment "TAIL_ROTOR".
+2026-03-10 17:57:03.188 ERROR   APP (Main): Error: Unit [Mi-8MT]: Corrupt damage model.
+2026-03-10 17:57:03.307 WARNING FLIGHT (Main): No taxiroad found on Olf Orote from 3 to 4
+2026-03-10 17:57:03.344 INFO    APP (Main): MissionSpawn:spawnVehicles 81
+2026-03-10 17:57:03.833 INFO    GRAPHICSVISTA (Main): Creating Resource "Unicode" of type 1
+2026-03-10 17:57:05.846 INFO    APP (Main): MissionSpawn:spawnCoalition blue
+2026-03-10 17:57:05.846 INFO    APP (Main): MissionSpawn:spawnPlanes 2
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object104".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object025".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object022".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object024".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object023".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object021".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object026".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object063".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "collection".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object027".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object028".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object029".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object030".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object031".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object065".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "collection".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object040".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object054".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object064".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object001".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object044".
+2026-03-10 17:57:06.008 ERROR   WORLDGENERAL (Main): Error: Unit [vwv_a1_skyraider]: No property record for cell "Object007".
+2026-03-10 17:57:06.008 ERROR   APP (Main): Error: Unit [vwv_a1_skyraider]: Corrupt damage model.
+2026-03-10 17:57:06.138 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:06.138 ERROR   APP (Main): missed aicraft descriptor for Bronco-OV-10A, making placeholder
+2026-03-10 17:57:06.264 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:06.264 INFO    APP (Main): MissionSpawn:spawnHelicopters 2
+2026-03-10 17:57:06.391 INFO    APP (Main): MissionSpawn:spawnVehicles 2
+2026-03-10 17:57:07.201 ERROR   wWeaponSystemManager (Main): rangeFindingTarget not defined!! vap_us_hooch_radio
+2026-03-10 17:57:07.204 WARNING LOG (17172): 2 duplicate message(s) skipped.
+2026-03-10 17:57:07.204 INFO    APP (Main): MissionSpawn:spawnPlanes 80
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for cell "WHEEL_F".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for cell "collision_belly".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for cell "WHEEL_R".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for cell "WHEEL_L".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for segment "FRONT_WHEEL".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for segment "WING_L_OUT".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for segment "NOSE_CENTR".
+2026-03-10 17:57:07.265 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for segment "RIGHT_WHEEL".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No property record for segment "LEFT_WHEEL".
+2026-03-10 17:57:07.265 ERROR   WORLDGENERAL (Main): Error: Unit [F-14A-135-GR]: No cell for property records CELL#147 CELL#150 CELL#164 CELL#166 CELL#169 CELL#170 CELL#178 CELL#179 CELL#180 CELL#184 CELL#185.
+2026-03-10 17:57:07.265 ERROR   APP (Main): Error: Unit [F-14A-135-GR]: Corrupt damage model.
+2026-03-10 17:57:07.452 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:07.452 ERROR   EDCORE (21388): Can't open file: /models/.
+2026-03-10 17:57:07.592 WARNING LOG (17172): 2 duplicate message(s) skipped.
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "CABIN_LEFT_SIDE".
+2026-03-10 17:57:07.592 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "FRONT_WHEEL".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "LEFT_WHEEL".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "NOSE_CENTR".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "RIGHT_WHEEL".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "NOSE_CENTR".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "RUDDER_Spline".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "ELEVATOR_L".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "ELEVATOR_R".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "WING_L_01".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "WING_L_02".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "WING_r_01".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "WING_r_02".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "PaveSpike_Body_Top".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "PaveSpike_Body_Side".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "PaveSpike_Tail_Side".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "PaveSpike_Tail_Top".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "PaveSpike_Head_Side".
+2026-03-10 17:57:07.592 ERROR   WORLDGENERAL (Main): Error: Unit [F-4E-45MC]: No property record for segment "PaveSpike_Head_Top".
+2026-03-10 17:57:07.592 ERROR   APP (Main): Error: Unit [F-4E-45MC]: Corrupt damage model.
+2026-03-10 17:57:07.644 ERROR   EDCORE (18112): Can't open file: /models/.
+2026-03-10 17:57:07.714 WARNING LOG (17172): 2 duplicate message(s) skipped.
+2026-03-10 17:57:07.714 ERROR   APP (Main): Error: Unit [F-4E-45MC]: Corrupt damage model.
+2026-03-10 17:57:07.720 INFO    APP (Main): MissionSpawn:spawnHelicopters 80
+2026-03-10 17:57:07.720 INFO    APP (Main): MissionSpawn:spawnVehicles 80
+2026-03-10 17:57:07.722 INFO    APP (Main): MissionSpawn:spawnPlanes 4
+2026-03-10 17:57:07.722 INFO    APP (Main): MissionSpawn:spawnPlanes 5
+2026-03-10 17:57:07.733 INFO    Scripting (Main): event:type=mission start,event_id=615,t=0,linked_event_id=0,ta=21600,
+2026-03-10 17:57:07.824 INFO    TACVIEW.EXPORT.LUA (Main): Starting [C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts/TacviewGameExport.lua]
+2026-03-10 17:57:07.824 INFO    TACVIEW.EXPORT.LUA (Main): Loading C++ flight data recorder from [C:\Users\DCSgoon\Saved Games\MemphisBBQ\Mods\tech\Tacview\bin\]
+2026-03-10 17:57:07.824 INFO    TACVIEW.EXPORT.LUA (Main): Tacview 1.9.4.200 C++ flight data recorder successfully loaded.
+2026-03-10 17:57:08.064 WARNING SCRIPTING (Main): MIST|init|1654: Init time: 0
+2026-03-10 17:57:08.064 INFO    SCRIPTING (Main): Mist version 4.5.122 loaded.
+2026-03-10 17:57:08.083 INFO    ASYNCNET (Main): simulation is ready, state=ssPaused
+2026-03-10 17:57:08.093 INFO    Dispatcher (Main): precache units resources in slots
+2026-03-10 17:57:08.132 ERROR   WORLDGENERAL (Main): Error: Unit [A-4E-C]: No property record for segment "Line008".
+2026-03-10 17:57:08.132 ERROR   WORLDGENERAL (Main): Error: Unit [A-4E-C]: No property record for segment "FRONT_WHEEL".
+2026-03-10 17:57:08.132 ERROR   WORLDGENERAL (Main): Error: Unit [A-4E-C]: No property record for segment "LEFT_WHEEL".
+2026-03-10 17:57:08.132 ERROR   WORLDGENERAL (Main): Error: Unit [A-4E-C]: No property record for segment "RIGHT_WHEEL".
+2026-03-10 17:57:08.396 ERROR   WORLDGENERAL (Main): Error: Unit [A-10C_2]: No cell for property record CELL#138 CELL#140.
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for cell "KEEL_R001".
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for segment "RIGHT_WHEEL".
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for segment "CargoMIDloadmotion_Stabilizer".
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for segment "CargoFWDloadmotion_Stabilizer".
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for segment "Line_STABIL_L".
+2026-03-10 17:57:08.652 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for segment "LEFT_WHEEL".
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for segment "CargoAFTloadmotion_Stabilizer".
+2026-03-10 17:57:08.652 ERROR   WORLDGENERAL (Main): Error: Unit [Hercules]: No property record for segment "FRONT_WHEEL".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for cell "WHEEL_F".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for cell "collision_belly".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for cell "WHEEL_R".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for cell "WHEEL_L".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for segment "FRONT_WHEEL".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for segment "WING_L_OUT".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for segment "NOSE_CENTR".
+2026-03-10 17:57:09.362 WARNING LOG (17172): 1 duplicate message(s) skipped.
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for segment "RIGHT_WHEEL".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No property record for segment "LEFT_WHEEL".
+2026-03-10 17:57:09.362 ERROR   WORLDGENERAL (Main): Error: Unit [F-14B]: No cell for property records CELL#147 CELL#150 CELL#164 CELL#166 CELL#169 CELL#170 CELL#178 CELL#179 CELL#180 CELL#184 CELL#185.
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for cell "FIN_R_BOTTOM".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for cell "Canopy".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for cell "Box002".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for cell "Box003".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for cell "Box005".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for segment "NOSE_CENTR".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for segment "FIN_R_BOTTOM".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for segment "FRONT_WHEEL".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for segment "LEFT_WHEEL".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No property record for segment "RIGHT_WHEEL".
+2026-03-10 17:57:09.440 ERROR   WORLDGENERAL (Main): Error: Unit [AJS37]: No cell for property records CELL#137 CELL#138 CELL#139 CELL#140.
+2026-03-10 17:57:09.562 ERROR   WORLDGENERAL (Main): Error: Unit [F4U-1D_CW]: No property record for segment "MAIN".
+2026-03-10 17:57:09.562 ERROR   WORLDGENERAL (Main): Error: Unit [F4U-1D_CW]: No property record for segment "NOSE".
+2026-03-10 17:57:09.562 ERROR   WORLDGENERAL (Main): Error: Unit [F4U-1D_CW]: No property record for segment "TAIL_TOP001".
+2026-03-10 17:57:09.562 ERROR   WORLDGENERAL (Main): Error: Unit [F4U-1D]: No property record for segment "MAIN".
+2026-03-10 17:57:09.562 ERROR   WORLDGENERAL (Main): Error: Unit [F4U-1D]: No property record for segment "NOSE".
+2026-03-10 17:57:09.562 ERROR   WORLDGENERAL (Main): Error: Unit [F4U-1D]: No property record for segment "TAIL_TOP001".
+2026-03-10 17:57:09.925 ERROR   WORLDGENERAL (Main): Error: Unit [UH-1H]: No property record for cell "WING_L_PART_IN".
+2026-03-10 17:57:09.925 ERROR   WORLDGENERAL (Main): Error: Unit [UH-1H]: No property record for segment "Shape003".
+2026-03-10 17:57:09.925 ERROR   WORLDGENERAL (Main): Error: Unit [UH-1H]: No property record for segment " BLADE_1_CENTER".
+2026-03-10 17:57:09.925 ERROR   WORLDGENERAL (Main): Error: Unit [UH-1H]: No property record for segment "COCKPIT".
+2026-03-10 17:57:09.925 ERROR   WORLDGENERAL (Main): Error: Unit [UH-1H]: No cell for property record RUDDER.
+2026-03-10 17:57:10.111 ERROR   WORLDGENERAL (Main): Error: Unit [SA342Minigun]: No property record for cell "NOSE_BOTTOM".
+2026-03-10 17:57:10.111 ERROR   WORLDGENERAL (Main): Error: Unit [SA342Minigun]: No property record for segment "NOSE_BOTTOM".
+2026-03-10 17:57:10.243 ERROR   NGMODEL (21388): Can't load lod OH58D-oblomok.edm of model oh58d-oblomok. Reason: Wrong version of model file.
+2026-03-10 17:57:10.309 ERROR   WORLDGENERAL (Main): Error: Unit [SA342L]: No property record for cell "NOSE_BOTTOM".
+2026-03-10 17:57:10.309 ERROR   WORLDGENERAL (Main): Error: Unit [SA342L]: No property record for segment "NOSE_BOTTOM".
+2026-03-10 17:57:11.363 INFO    EDCORE (Main): Created game pool: h:2 n:12 l:2
+2026-03-10 17:57:11.363 INFO    Dispatcher (Main): loadMission Done: Control passed to the player
+2026-03-10 21:41:56.795 ERROR   ASYNCNET (Main): Server update failed with code 401. The server will be unlisted.
+2026-03-10 21:44:44.752 ERROR   ASYNCNET (20732): The session has expired (401). Exiting...
+2026-03-10 21:44:44.755 INFO    Dispatcher (Main): Stop
+2026-03-10 21:44:44.757 INFO    Scripting (Main): event:type=mission end,comment=winner: , msg: ,t=0,linked_event_id=0,event_id=618,
+2026-03-10 21:44:45.054 ERROR   LuaHooks (Main): [string "C:\Users\DCSgoon\Saved Games\MemphisBBQ\Scripts\Hooks\bhHook.lua"]:168: attempt to index upvalue 'tcp' (a nil value)
+2026-03-10 21:44:45.054 INFO    TACVIEW.DLL (Main): End of flight data recorder.
+2026-03-10 21:44:45.096 WARNING FLIGHT (Main): NO ATC COMM HELIPAD + Lakenfield FARP:127500000
+2026-03-10 21:44:45.096 WARNING FLIGHT (Main): NO ATC COMM HELIPAD + South Hill FARP:127500000
+2026-03-10 21:44:45.096 WARNING FLIGHT (Main): NO ATC COMM HELIPAD + Olf Orote FARP-1-5:127500000
+2026-03-10 21:44:45.096 WARNING FLIGHT (Main): NO ATC COMM HELIPAD + Lilypad FARP 1:127500000
+2026-03-10 21:44:45.257 INFO    TERRAIN (Main): lSystem::CleanScenes()
+2026-03-10 21:44:45.257 INFO    WORLDGENERAL (Main): TerrainUtility:: updated in parallel: 0, updated in the main thread: 0
+2026-03-10 21:44:45.257 INFO    ASYNCNET (Main): simulation stopped, state=ssIdle
+2026-03-10 17:56:11.000 ERROR_ONCE  (): 
+2026-03-10 21:44:45.289 INFO    EDCORE (Main): Created boot pool: n:16
+2026-03-10 21:44:45.289 INFO    WORLDGENERAL (Main): wDetectorWorker:: updated in parallel: 0, updated in the main thread: 0
+2026-03-10 21:44:45.313 INFO    EDCORE (Main): (dDispatcher)enterToState_:3
+2026-03-10 21:44:45.316 INFO    EDCORE (Main): (dDispatcher)enterToState_:5
+2026-03-10 21:44:45.342 INFO    APP (Main): application shutdown
+2026-03-10 21:44:45.343 INFO    WorldPlugIns (Main): Stopping preloader...
+2026-03-10 21:44:45.469 INFO    ASYNCNET (Main): Session was closed.
+2026-03-10 21:44:45.469 INFO    ASYNCNET (Main): server has stopped
+2026-03-10 21:44:45.765 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 0
+2026-03-10 21:44:45.769 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 1
+2026-03-10 21:44:45.770 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 2
+2026-03-10 21:44:45.890 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 3
+2026-03-10 21:44:45.996 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 4
+2026-03-10 21:44:46.024 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 5
+2026-03-10 21:44:46.027 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 6
+2026-03-10 21:44:46.033 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 7
+2026-03-10 21:44:46.033 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 8
+2026-03-10 21:44:46.035 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 9
+2026-03-10 21:44:46.035 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 10
+2026-03-10 21:44:46.036 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 11
+2026-03-10 21:44:46.036 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 12
+2026-03-10 21:44:46.037 INFO    EDOBJECTS (Main): lTypeObjectManagerImpl::clear 13
+2026-03-10 21:44:46.047 INFO    WorldPlugIns (Main): Deinitializing plugins...
+2026-03-10 21:44:46.787 INFO    TERRAIN (Main): lSystem::exit()
+2026-03-10 21:44:46.787 INFO    TERRAIN (Main): lSystem::CleanScenes()
+2026-03-10 21:44:46.787 INFO    INTER (Main): ITerrainEntryPoint::close()
+2026-03-10 21:44:48.236 INFO    INTER (Main): ITerrainGraphicsEntryPoint::close()
+2026-03-10 21:44:48.236 INFO    INTER (Main): ITerrainEntryPoint::close()

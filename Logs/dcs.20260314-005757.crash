@@ -1,0 +1,28 @@
+# -------------- 20260314-005757 --------------
+DCS/2.9.25.21123 (x86_64; MT; Windows NT 10.0.26100)
+C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll
+# C0000005 ACCESS_VIOLATION at 00007ffe6f902251 00:00000000
+SymInit: Symbol-SearchPath: 'C:\Program Files\Eagle Dynamics\DCS World Server\bin;', symOptions: 532, UserName: 'DCSgoon'
+OS-Version: 10.0.26100 () 0x100-0x1
+0x0000000000012251 (VCRUNTIME140): memmove + 0x181
+0x0000000000a9d7e7 (DCS_server): SW + 0x539477
+0x0000000000b5881e (DCS_server): SW + 0x5F44AE
+0x000000000005f67d (Scripting): Scripting::regLuaTime + 0x1F7D
+0x0000000000006ee5 (lua): luaD_growstack + 0x4B5
+0x00000000000131cc (lua): luaS_newlstr + 0x3E8C
+0x00000000000068ab (lua): lua_setlocal + 0xA0B
+0x00000000000070cf (lua): luaD_growstack + 0x69F
+0x0000000000006a9e (lua): luaD_growstack + 0x6E
+0x0000000000001c00 (lua): lua_pcall + 0x60
+0x000000000007cbd9 (edCore): ED_lua_pcall + 0x229
+0x000000000005d15b (Scripting): Scripting::regLuaStaticObject + 0x83B
+0x0000000000004508 (World): wSimTrace::CommandsTraceDiscreteIsOn + 0x3D8
+0x0000000000004aa2 (World): wSimCalendar::DoActionsUntil + 0x262
+0x00000000009c1386 (DCS_server): SW + 0x45D016
+0x00000000009c1064 (DCS_server): SW + 0x45CCF4
+0x00000000009e4339 (DCS_server): SW + 0x47FFC9
+0x0000000000995894 (DCS_server): SW + 0x431524
+0x0000000000996ec3 (DCS_server): SW + 0x432B53
+0x0000000002324239 (DCS_server): AmdPowerXpressRequestHighPerformance + 0xEC4235
+0x00000000010417b6 (DCS_server): SW + 0xADD446
+0x000000000002e8d7 (KERNEL32): BaseThreadInitThunk + 0x17
