@@ -79,8 +79,3 @@ All VWV ships, buildings, and the Vietnam Assets Pack ship together in the **TeT
 - USS Knox DE1052 · USS Gray DE1054 · USS Kirk DE1087
 - PBR MkII · P-4 Torpedo Boat
 
-## Server
-
-- DCS 2.9.24 / Mariana Islands theater
-- 8 cores / 96 GB RAM, 20 FPS cap (headless)
-- Address: `50.116.44.155:10309`
