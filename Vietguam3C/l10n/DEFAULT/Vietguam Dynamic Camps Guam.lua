@@ -60,8 +60,8 @@ GroundZoneTable1 = { ZONE:New( "DYNCampA1" ), ZONE:New( "DYNCampA2" ), ZONE:New(
 -- Each new SPAWN will randomize the location, with a defined time interval of 30 seconds with 50% time variation (randomization)
 
 Spawn_Vehicle_1 = SPAWN:New( "CampA1" )  
- :InitLimit( 120, 0 )
+ :InitLimit( 200, 0 )
  :InitRandomizeRoute( 1, 1, 25 )
  :InitRandomizeZones( GroundZoneTable1 )
  :InitRandomizeTemplate( GroundTable1 )
- :SpawnScheduled( 900, .3 )
+ :SpawnScheduled( 450, .5 )

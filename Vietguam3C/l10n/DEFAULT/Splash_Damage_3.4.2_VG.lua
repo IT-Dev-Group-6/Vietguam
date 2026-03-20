@@ -93,7 +93,7 @@ splash_damage_options = {
 
     ---------------------------------------------------------------------- Basic Splash Settings -------------------------------------------------------------
     ["static_damage_boost"] = 2000, --apply extra damage to Unit.Category.STRUCTUREs with wave explosions
-    ["wave_explosions"] = true, --secondary explosions on top of game objects, radiating outward from the impact point and scaled based on size of object and distance from weapon impact point
+    ["wave_explosions"] = false, --secondary explosions on top of game objects, radiating outward from the impact point and scaled based on size of object and distance from weapon impact point -- disabled: DCS 2.9.25 causes ACCESS_VIOLATION in regLuaStaticObject when getDesc() is called on static-type units (SAM components, WWII props, etc.) hit within blast radius
     ["larger_explosions"] = true, --secondary explosions on top of weapon impact points, dictated by the values in the explTable
     ["damage_model"] = true, --allow blast wave to affect ground unit movement and weapons
     ["blast_search_radius"] = 90, --this is the max size of any blast wave radius, since we will only find objects within this zone.  Only used if dynamic is not enabled
