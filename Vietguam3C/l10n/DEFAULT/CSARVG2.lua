@@ -192,6 +192,7 @@ csar.bluesmokecolor = 4 -- Color of smokemarker for blue side, 0 is green, 1 is 
 csar.redsmokecolor = 1 -- Color of smokemarker for red side, 0 is green, 1 is red, 2 is white, 3 is orange and 4 is blue
 
 csar.requestdelay = 2 -- Time in seconds before the survivors will request Medevac
+csar.activeCheckTimers = {} -- tracks active checkWoundedGroupStatus chains per heli+group to prevent duplicates on respawn
 
 csar.coordtype = 3 -- Use Lat/Long DDM (0), Lat/Long DMS (1), MGRS (2), Bullseye imperial (3) or Bullseye metric (4) for coordinates.
 csar.coordaccuracy = 1 -- Precision of the reported coordinates, see MIST-docs at http://wiki.hoggit.us/view/GetMGRSString
@@ -412,7 +413,11 @@ function csar.eventHandler:onEvent(_event)
                         -- queue up script
                         -- Schedule timer to check when to pop smoke
                           
-                          timer.scheduleFunction(csar.checkWoundedGroupStatus, { _heliName, _woundedName }, timer.getTime() + 5)
+                          local _timerKey = _heliName .. "|" .. _woundedName
+                        if not csar.activeCheckTimers[_timerKey] then
+                            csar.activeCheckTimers[_timerKey] = true
+                            timer.scheduleFunction(csar.checkWoundedGroupStatus, { _heliName, _woundedName }, timer.getTime() + 5)
+                        end
 
                     end
                 end
@@ -1035,7 +1040,11 @@ function csar.initSARForPilot(_downedGroup, _freq)
                     timer.scheduleFunction(csar.delayedHelpMessage, { _unitName, _medevacText, _groupName }, timer.getTime() + csar.requestdelay)
 
                     -- Schedule timer to check when to pop smoke
-                    timer.scheduleFunction(csar.checkWoundedGroupStatus, { _unitName, _groupName }, timer.getTime() + 1)
+                    local _timerKey = _unitName .. "|" .. _groupName
+                    if not csar.activeCheckTimers[_timerKey] then
+                        csar.activeCheckTimers[_timerKey] = true
+                        timer.scheduleFunction(csar.checkWoundedGroupStatus, { _unitName, _groupName }, timer.getTime() + 1)
+                    end
                 end
             else
                 --env.warning(string.format("Medevac unit %s not active", _heliName), false)
@@ -1062,6 +1071,7 @@ function csar.checkWoundedGroupStatus(_argument)
         -- if wounded group is not here then message alread been sent to SARs
         -- stop processing any further
         if csar.woundedGroups[_woundedGroupName] == nil then
+            csar.activeCheckTimers[_heliName .. "|" .. _woundedGroupName] = nil
             return
         end
         

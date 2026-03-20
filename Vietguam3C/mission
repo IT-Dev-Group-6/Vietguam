@@ -343,6 +343,7 @@ Spawn_Vehicle_1 = SPAWN:New( \\\"VG Shoreline Patrol 1\\\" )  \\\
 			[104] = "a_deactivate_group(941);a_out_text_delay(getValueDictByKey(\"DictKey_ActionText_63\"), 10, false, 0); mission.trig.func[104]=nil;",
 			[105] = "a_out_text_delay(getValueDictByKey(\"DictKey_ActionText_64\"), 10, false, 0); mission.trig.func[105]=nil;",
 			[106] = "a_end_mission(\"blue\", getValueDictByKey(\"DictKey_ActionText_68\"), 0); mission.trig.func[106]=nil;",
+			[107] = "a_do_script_file(getValueResourceByKey(\"ResKey_Action_219\")); mission.trig.func[107]=nil;",
 		}, -- end of ["actions"]
 		["events"] = {},
 		["custom"] = {},
@@ -453,6 +454,7 @@ Spawn_Vehicle_1 = SPAWN:New( \\\"VG Shoreline Patrol 1\\\" )  \\\
 			[104] = "if mission.trig.conditions[104]() then mission.trig.actions[104]() end",
 			[105] = "if mission.trig.conditions[105]() then mission.trig.actions[105]() end",
 			[106] = "if mission.trig.conditions[106]() then mission.trig.actions[106]() end",
+			[107] = "if mission.trig.conditions[107]() then mission.trig.actions[107]() end",
 		}, -- end of ["func"]
 		["flag"] = 
 		{
@@ -671,6 +673,7 @@ Spawn_Vehicle_1 = SPAWN:New( \\\"VG Shoreline Patrol 1\\\" )  \\\
 			[104] = "return(c_all_of_group_in_zone(941, 201) )",
 			[105] = "return(c_group_dead(938) or c_group_dead(941) )",
 			[106] = "return(c_all_of_coalition_out_zone(\"red\", 241, \"ALL\") )",
+			[107] = "return(c_time_after(1) )",
 		}, -- end of ["conditions"]
 		["customStartup"] = {},
 		["funcStartup"] = 
