@@ -1,5 +1,7 @@
 # Vietguam 3C
 
+![Vietguam 3C — Welcome Back to the Jungle](Docs/vietguam3c-promo.png)
+
 A DCS World multiplayer mission for the **Mariana Islands** theater.
 
 ## Scenario
@@ -18,7 +20,7 @@ Vietguam3C/          — Extracted .miz contents (deploy-ready)
     Vietguam Dynamic Camps Guam.lua
     CSARVG2.lua
     CTLD_dyn2VG.lua
-    Splash_Damage_3.4_VG.lua
+    Splash_Damage_3.4.2_VG.lua
     Moose2.9.11.lua
     mist_4_5_122.lua
 Docs/                — Analysis, release notes, and issue tracking
@@ -39,7 +41,7 @@ Logs/                — DCS server logs from live sessions
 | MIST | 4.5.122 | Do not modify |
 | CTLD | — | Cargo/logistics system |
 | CSAR | — | Combat Search & Rescue |
-| Splash Damage | 3.4 VG | Patched — static object crash fix applied |
+| Splash Damage | 3.4.2 VG | Patched — static object crash fix applied |
 
 ## Server
 
