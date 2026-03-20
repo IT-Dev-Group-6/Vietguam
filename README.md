@@ -43,8 +43,44 @@ Logs/                — DCS server logs from live sessions
 | CSAR | — | Combat Search & Rescue |
 | Splash Damage | 3.4.2 VG | Patched — static object crash fix applied |
 
+## Required Mods
+
+All players need the aircraft mods for a full experience. The tech/asset mods are required server-side and recommended client-side for correct unit visuals.
+
+### Aircraft
+
+| Mod | Download |
+|---|---|
+| A-4E-C Skyhawk | [GitHub](https://github.com/Community-A-4E/community-a4e-c/releases/latest) |
+| C-130 Hercules (Anubis) | [ED Forums](https://forum.dcs.world/topic/252075-dcs-super-hercules-mod-by-anubis/) |
+| OH-6A Cayuse | [GitHub](https://github.com/tobi-be/DCS-OH-6A/releases) |
+| VWV A-1 Skyraider | [VWV Package](https://github.com/tspindler-cms/tetet-vwv/releases) |
+| VWV A-5 Vigilante | [VWV Package](https://github.com/tspindler-cms/tetet-vwv/releases) |
+| VWV F-8 Crusader | [VWV Package](https://github.com/tspindler-cms/tetet-vwv/releases) |
+| VWV H-2 Seasprite | [VWV Package](https://github.com/tspindler-cms/tetet-vwv/releases) |
+| VWV MiG-17 | [VWV Package](https://github.com/tspindler-cms/tetet-vwv/releases) |
+| VWV MiG-21MF | [VWV Package](https://github.com/tspindler-cms/tetet-vwv/releases) |
+| VWV O-1 Bird Dog | [VWV Package](https://github.com/tspindler-cms/tetet-vwv/releases) |
+
+### Tech / Assets (server-side required)
+
+All VWV ships, buildings, and the Vietnam Assets Pack ship together in the **TeTeT Vietnam War Vessels** package.
+
+| Mod | Download |
+|---|---|
+| Vietnam War Vessels (VWV) — includes all ships, boats, buildings, and Vietnam Assets Pack | [GitHub](https://github.com/tspindler-cms/tetet-vwv/releases) · [ED Forums](https://forum.dcs.world/topic/338387-tetets-vietnam-war-vessels/) |
+
+**Vessels included in VWV:**
+- USS Bon Homme Richard CVA-31
+- USS New Jersey BB62
+- USS Allen M Sumner DD692 · USS Bigelow DD942 · USS Laffey DD724 · USS Maddox DD731
+- USS Fletcher FRAMII · USS The Sullivans DD537
+- USS Forrest Sherman DD931
+- USS Knox DE1052 · USS Gray DE1054 · USS Kirk DE1087
+- PBR MkII · P-4 Torpedo Boat
+
 ## Server
 
 - DCS 2.9.24 / Mariana Islands theater
 - 8 cores / 96 GB RAM, 20 FPS cap (headless)
-- Required mods: Vietnam Assets Pack (server-side install required for wreckage models)
+- Address: `50.116.44.155:10309`
