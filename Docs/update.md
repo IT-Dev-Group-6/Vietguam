@@ -1,3 +1,22 @@
+Vietguam Update: 3D (2026-04-11)
+
+All aircraft choices have reverted back to the original Vietguam time frame of 1974 including period correct weapons. Aircraft and weapons available prior to late 1974 are available.
+Implemented a fully functional economy system. Friendly CAP/AFAC and other flights cost money and points are awarded based on destruction of enemy bases, buildings and units.
+Redesigned entire F10 menu to function with economy system and new CTLD/CSAR options.
+Full player ranking system allows for more dynamic implementation of the economy system.
+Special Forces Extraction missions are now unlimited, randomly placed and one at a time. Look for green smoke and go get our boys back, mission prompts will show on screen as well as can be redisplayed via the F10 menu. Fully integrated with the economy system. Use the SF Extraction F10 menu option NOT the CTLD extract troops option. Using the CTLD Extract/Insert will result in no points being awarded.
+Added various new custom LUA files and LUA file fixes to maximize performance and options.
+
+SUMMARY:
+Expect optimized performance in many areas of GUAM. The economy can always be altered if we feel points are not correctly applied via task, just let me know in a PM.
+
+HUGE THANK YOU:
+Baked Potato went out of his way to help out with AI assistance. Without his help these changes would have taken an exponentially longer amount of time.
+
+~ Dropshot ~ (Goon Squadron VFA-270, IT - DEV GROUP 6)
+
+---
+
 Vietguam Update: 3C
 
 Greetings and all that happy horseshit! Welcome back to the Jungle Goons! I apologize for the lengthy hiatus period since the last Vietguam update, life comes first. Without further a due I present to you the long awaited and latest update for Vietguam and its update notes. This update has been brought to you in part by the famous @Doc and his AI wizardry.
