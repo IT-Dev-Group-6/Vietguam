@@ -1,6 +1,6 @@
 # Vietguam 3D
 
-![Vietguam 3C — Welcome Back to the Jungle](Docs/vietguam3c-promo.png)
+![Vietguam 3D](Docs/Goon_Squad_Vietguam_3d.png)
 
 A DCS World multiplayer mission for the **Mariana Islands** theater.
 

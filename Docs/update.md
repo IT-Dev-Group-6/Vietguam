@@ -1,3 +1,5 @@
+![Vietguam 3D](Goon_Squad_Vietguam_3d.png)
+
 Vietguam Update: 3D (2026-04-11)
 
 All aircraft choices have reverted back to the original Vietguam time frame of 1974 including period correct weapons. Aircraft and weapons available prior to late 1974 are available.
