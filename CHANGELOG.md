@@ -4,6 +4,20 @@ All notable changes to the Vietguam mission are listed here, newest first.
 
 ---
 
+## [3D6.2.0] — 2026-04-11
+- Aircraft selection reverted to 1974 timeframe with period-correct weapons; aircraft and munitions available prior to late 1974 only
+- Implemented VG_Economy: credit economy, player ranking system, and weapon restrictions
+- Redesigned F10 menu to integrate economy system and updated CTLD/CSAR options
+- Special Forces Extraction (VG_HVT_Extraction) — now unlimited, randomly placed, one at a time; economy-integrated with credit awards; use the SF Extraction F10 menu (not CTLD extract)
+- Added EWRS (Early Warning Radar System) — GCI/BRA callouts via MOOSE
+- Added VG_CTLD_Overhaul — per-aircraft cargo limits, supply crates, warehouse resupply
+- Added VG_Performance — post-load optimization patch (load last)
+- Updated Splash Damage to 3.4.2 VG — patched for static object crash on DCS 2.9.25+
+- Updated CSAR to v3 (CSARVG2.lua)
+- Added PersistentWorld 2.16e
+
+---
+
 ## [3C9] — 2026-03-15
 - Added rangefinder units for updated flak — now tracks at correct altitudes
 - Adjusted SAM groups with correct rangefinder/tracking units — range and altitude improved

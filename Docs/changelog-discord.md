@@ -326,4 +326,24 @@ Upcoming: Future updates will phase out aircraft outside the 1975/1976 timeframe
 
 ---
 
+## Vietguam 3D6.2.0
+**Dropshot** — 4/11/2026
+
+![Vietguam 3D](Goon_Squad_Vietguam_3d.png)
+
+Credited: Baked Potato (assistance).
+
+- Aircraft selection reverted to the original 1974 timeframe with period-correct weapons — nothing post-late-1974 available
+- Implemented a fully functional economy system: credits awarded for destroying enemy bases, buildings, and units
+- Full player ranking system integrated with the economy
+- Redesigned F10 menu to support economy, ranking, and updated CTLD/CSAR options
+- Special Forces Extraction missions are now unlimited and randomly placed — one at a time; look for green smoke; mission prompt on-screen and re-displayable via F10 menu; fully integrated with economy (credit awards on success); **use SF Extraction F10 option, not CTLD Extract/Insert**
+- Added EWRS (Early Warning Radar System) — GCI/BRA callouts for friendly aircraft
+- Added CTLD Overhaul — per-aircraft cargo limits, supply crates, warehouse resupply
+- Added performance optimization patch (loads last at mission start)
+- Updated Splash Damage to 3.4.2 VG — static object crash fix applied
+- Updated CSAR to v3
+
+---
+
 *Document compiled from Discord channel history. Pre-git development history for reference.*
