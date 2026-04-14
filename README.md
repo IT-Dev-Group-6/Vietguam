@@ -6,7 +6,7 @@ A DCS World multiplayer mission for the **Mariana Islands** theater.
 
 ## Scenario
 
-June 1978. North Vietnam has allied with guerilla fighters occupying the Mariana Islands — creating "Vietguam." Blue (US) forces must destroy enemy jungle camps, convoys, naval patrols, and six main bases while conducting CSAR operations.
+June 1974. North Vietnam has allied with guerilla fighters occupying the Mariana Islands — creating "Vietguam." Blue (US) forces must destroy enemy jungle camps, convoys, naval patrols, and six main bases while conducting CSAR operations.
 
 **Island progression:** Rota → Tinian/Aguijan → Saipan → Guam
 
