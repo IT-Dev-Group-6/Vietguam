@@ -331,7 +331,7 @@ Upcoming: Future updates will phase out aircraft outside the 1975/1976 timeframe
 
 ![Vietguam 3D](Goon_Squad_Vietguam_3d.png)
 
-Credited: Baked Potato (AI assistance).
+Credited: Baked Potato (assistance).
 
 - Aircraft selection reverted to the original 1974 timeframe with period-correct weapons — nothing post-late-1974 available
 - Implemented a fully functional economy system: credits awarded for destroying enemy bases, buildings, and units
