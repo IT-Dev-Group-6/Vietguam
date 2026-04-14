@@ -1,6 +1,6 @@
-# Vietguam 3C
+# Vietguam 3D
 
-![Vietguam 3C — Welcome Back to the Jungle](Docs/vietguam3c-promo.png)
+![Vietguam 3D](Docs/Goon_Squad_Vietguam_3d.png)
 
 A DCS World multiplayer mission for the **Mariana Islands** theater.
 
@@ -13,10 +13,14 @@ June 1978. North Vietnam has allied with guerilla fighters occupying the Mariana
 ## Repository Structure
 
 ```
-Vietguam3C/          — Extracted .miz contents (deploy-ready)
-  mission            — Main mission Lua table (~5.2MB)
+Vietguam3D6.2.0/     — Extracted .miz contents (deploy-ready)
+  mission            — Main mission Lua table
   l10n/DEFAULT/      — Scripts, audio, and images
-    VietGuamMenu.lua
+    VG_Economy.lua
+    VG_CTLD_Overhaul.lua
+    VG_HVT_Extraction.lua
+    VG_Performance (1).lua
+    EWRS.lua
     Vietguam Dynamic Camps Guam.lua
     CSARVG2.lua
     CTLD_dyn2VG.lua
@@ -29,19 +33,24 @@ Logs/                — DCS server logs from live sessions
 
 ## Deployment
 
-1. Edit scripts in `Vietguam3C/l10n/DEFAULT/` or the `mission` file
-2. Re-zip `Vietguam3C/` as `Vietguam3C.miz` (standard ZIP, no compression required)
+1. Edit scripts in `Vietguam3D6.2.0/l10n/DEFAULT/` or the `mission` file
+2. Re-zip `Vietguam3D6.2.0/` as `Vietguam3D6.2.0.miz` (standard ZIP, no compression required)
 3. Place `.miz` in the server missions directory
 
-## Frameworks
+## Frameworks & Scripts
 
-| Framework | Version | Notes |
-|---|---|---|
-| MOOSE | 2.9.11 | Do not modify |
-| MIST | 4.5.122 | Do not modify |
-| CTLD | — | Cargo/logistics system |
-| CSAR | — | Combat Search & Rescue |
-| Splash Damage | 3.4.2 VG | Patched — static object crash fix applied |
+| Script | Notes |
+|---|---|
+| MOOSE 2.9.11 | Do not modify |
+| MIST 4.5.122 | Do not modify |
+| CTLD | Cargo/logistics system |
+| CSAR | Combat Search & Rescue |
+| Splash Damage 3.4.2 VG | Patched — static object crash fix applied |
+| VG_Economy | Credit economy, rank system, weapon restrictions, F10 shop — replaces VietGuamMenu |
+| VG_CTLD_Overhaul | Per-aircraft cargo limits, supply crates, warehouse resupply |
+| VG_HVT_Extraction | Dynamic SF extraction across 25 HVT zones — replaces 19 static mission triggers |
+| EWRS | Early Warning Radar System — GCI/BRA callouts via MOOSE |
+| VG_Performance | Post-load optimization patch — load last |
 
 ## Required Mods
 
