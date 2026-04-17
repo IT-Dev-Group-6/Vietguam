@@ -1,7 +1,7 @@
 globals = {
     -- DCS core API
     "world", "trigger", "coalition", "country", "env", "timer",
-    "land", "atmosphere", "lfs", "net",
+    "land", "atmosphere", "lfs", "net", "coord",
     -- DCS classes
     "Group", "Unit", "Airbase", "StaticObject", "Object",
     "Controller", "Spot", "Weapon",
