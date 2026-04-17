@@ -20,6 +20,9 @@ globals = {
     "MOOSE",
     -- VG module globals
     "DYNC", "VG_CTLD", "VG_HVT", "VG_ECONOMY", "VG_CTLD_OVERHAUL",
+    "VGEcon", "HVT",
+    -- shared script globals
+    "Spawn_Vehicle_1", "splash_damage_options", "GroundTable1",
 }
 
 exclude_files = {
@@ -31,6 +34,13 @@ exclude_files = {
     "**/mist_*.lua",
     "**/Splash_Damage*.lua",
     "**/EWRS.lua",
+}
+
+-- suppress cosmetic/OOP-pattern warnings
+ignore = {
+    "611", -- trailing whitespace
+    "612", -- trailing whitespace in comment
+    "212", -- unused argument (fires on 'self' in OOP methods)
 }
 
 max_line_length = false
