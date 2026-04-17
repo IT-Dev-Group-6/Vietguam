@@ -39,10 +39,14 @@ exclude_files = {
 }
 
 ignore = {
-    "211", -- unused variable / used variable with unused hint (_foo naming)
+    "211", -- unused variable
     "212", -- unused argument (fires on 'self' in OOP methods)
     "213", -- unused loop variable
-    "6",   -- all whitespace warnings
+    "221", -- used variable with unused hint (_foo named but actually used)
+    "611", -- trailing whitespace
+    "612", -- trailing whitespace (variant)
+    "613", -- trailing whitespace in string
+    "614", -- trailing whitespace in comment
 }
 
 max_line_length = false
