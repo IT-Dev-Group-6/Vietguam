@@ -115,7 +115,6 @@ VGEcon.CTLDPrices = {
     ["HMMWV - Loss"]        = { price = 100, reqRank = 1 },
     ["M1045 HMMWV TOW"]     = { price = 150, reqRank = 2 },
     ["M1043 HMMWV Armament"]= { price = 150, reqRank = 2 },
-    ["HMMWV - Loss"]        = { price = 100, reqRank = 1 },
     -- AA systems
     ["Hawk"]                = { price = 500, reqRank = 4 },
     ["Vulcan"]              = { price = 300, reqRank = 3 },

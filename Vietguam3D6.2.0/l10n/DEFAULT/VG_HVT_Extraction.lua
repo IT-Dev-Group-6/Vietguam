@@ -225,7 +225,7 @@ function HVT.spawnNext()
     end, {}, timer.getTime() + HVT.ResmokeInterval, HVT.ResmokeInterval)
 
     -- Build location string for the message
-    local lat, lon, alt2 = coord.LOtoLL(pos3)
+    local lat, lon = coord.LOtoLL(pos3)
     local latStr = string.format("%02d°%05.2f'%s",
         math.floor(math.abs(lat)),
         (math.abs(lat) - math.floor(math.abs(lat))) * 60,
