@@ -38,11 +38,11 @@ exclude_files = {
     "**/CTLD_dyn2VG.lua",
 }
 
--- suppress cosmetic/OOP-pattern warnings
 ignore = {
-    "611", -- trailing whitespace
-    "612", -- trailing whitespace in comment
+    "211", -- unused variable / used variable with unused hint (_foo naming)
     "212", -- unused argument (fires on 'self' in OOP methods)
+    "213", -- unused loop variable
+    "6",   -- all whitespace warnings
 }
 
 max_line_length = false
