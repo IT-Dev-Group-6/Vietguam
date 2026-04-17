@@ -22,7 +22,7 @@ globals = {
     "DYNC", "VG_CTLD", "VG_HVT", "VG_ECONOMY", "VG_CTLD_OVERHAUL",
     "VGEcon", "HVT",
     -- shared script globals
-    "Spawn_Vehicle_1", "splash_damage_options", "GroundTable1",
+    "Spawn_Vehicle_1", "splash_damage_options", "GroundTable1", "GroundZoneTable1",
 }
 
 exclude_files = {
@@ -40,13 +40,9 @@ exclude_files = {
 
 ignore = {
     "211", -- unused variable
-    "212", -- unused argument (fires on 'self' in OOP methods)
+    "212", "^_", -- unused argument / any warning about _-prefixed variables
     "213", -- unused loop variable
-    "221", -- used variable with unused hint (_foo named but actually used)
-    "611", -- trailing whitespace
-    "612", -- trailing whitespace (variant)
-    "613", -- trailing whitespace in string
-    "614", -- trailing whitespace in comment
+    "611", "612", "613", "614", -- trailing whitespace variants
 }
 
 max_line_length = false
