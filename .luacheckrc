@@ -29,11 +29,13 @@ exclude_files = {
     -- old mission versions
     "Archive/**",
     "Vietguam3C/**",
-    -- third-party frameworks (not our code)
+    -- third-party frameworks and modified third-party scripts (not our code)
     "**/Moose*.lua",
     "**/mist_*.lua",
     "**/Splash_Damage*.lua",
     "**/EWRS.lua",
+    "**/CSARVG2.lua",
+    "**/CTLD_dyn2VG.lua",
 }
 
 -- suppress cosmetic/OOP-pattern warnings
