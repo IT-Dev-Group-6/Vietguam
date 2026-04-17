@@ -1,0 +1,36 @@
+globals = {
+    -- DCS core API
+    "world", "trigger", "coalition", "country", "env", "timer",
+    "land", "atmosphere", "lfs", "net",
+    -- DCS classes
+    "Group", "Unit", "Airbase", "StaticObject", "Object",
+    "Controller", "Spot", "Weapon",
+    -- DCS functions
+    "missionCommands",
+    -- MIST framework
+    "mist",
+    -- CTLD framework
+    "ctld",
+    -- CSAR script
+    "CSAR",
+    -- MOOSE classes used in VG scripts
+    "ZONE", "SPAWN", "GROUP", "EVENT",
+    "MENU_MISSION", "MENU_MISSION_COMMAND",
+    "MENU_COALITION", "MENU_COALITION_COMMAND",
+    "MOOSE",
+    -- VG module globals
+    "DYNC", "VG_CTLD", "VG_HVT", "VG_ECONOMY", "VG_CTLD_OVERHAUL",
+}
+
+exclude_files = {
+    -- old mission versions
+    "Archive/**",
+    "Vietguam3C/**",
+    -- third-party frameworks (not our code)
+    "**/Moose*.lua",
+    "**/mist_*.lua",
+    "**/Splash_Damage*.lua",
+    "**/EWRS.lua",
+}
+
+max_line_length = false
