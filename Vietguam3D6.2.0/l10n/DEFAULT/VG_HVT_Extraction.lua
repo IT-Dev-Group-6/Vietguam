@@ -82,6 +82,7 @@ HVT._smokeScheduleId = nil      -- mist schedule ID for re-smoking
 HVT._initialized     = false
 HVT._totalExtractions = 0
 HVT._totalKIA         = 0
+HVT._deadUnits        = {}       -- unit names already counted as KIA this cycle
 
 -- ============================================================================
 -- CORE LOGIC
@@ -208,6 +209,7 @@ function HVT.spawnNext()
     HVT._extracted       = false
     HVT._unitCount       = unitCount
     HVT._deadCount       = 0
+    HVT._deadUnits       = {}
 
     env.info("VG_HVT: SF team '" .. groupName .. "' (" .. unitCount .. " operators) spawned at " .. zoneName)
 
@@ -361,10 +363,27 @@ function HVT._hookDeathEvents()
             local unit = event.initiator
             if not unit then return end
 
-            local unitGroup = unit:getGroup()
+            local unitGroup = nil
+            if unit.getGroup then
+                local ok, group = pcall(function()
+                    return unit:getGroup()
+                end)
+                if ok then
+                    unitGroup = group
+                end
+            end
             if unitGroup then
                 local gName = unitGroup:getName()
                 if gName == HVT._activeGroupName then
+                    local unitName = nil
+                    if unit.getName then
+                        pcall(function()
+                            unitName = unit:getName()
+                        end)
+                    end
+                    if unitName and HVT._deadUnits[unitName] then return end
+                    if unitName then HVT._deadUnits[unitName] = true end
+
                     HVT._deadCount = HVT._deadCount + 1
                     env.info("VG_HVT: SF operator KIA (" .. HVT._deadCount .. "/" .. HVT._unitCount .. ")")
 
@@ -461,6 +480,7 @@ function HVT._cleanup()
     HVT._extracted       = false
     HVT._unitCount       = 0
     HVT._deadCount       = 0
+    HVT._deadUnits       = {}
 end
 
 -- ============================================================================
