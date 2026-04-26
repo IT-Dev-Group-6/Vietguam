@@ -1065,7 +1065,11 @@ function csar.checkWoundedGroupStatus(_argument)
             return
         end
         
-        local _woundedLeader = _woundedGroup[1]
+        local _woundedLeader = _woundedGroup and _woundedGroup[1]
+        if _woundedLeader == nil then
+            csar.woundedGroups[_woundedGroupName] = nil
+            return
+        end
         local _lookupKeyHeli = _heliName .. "_" .. _woundedLeader:getID() --lookup key for message state tracking
                 
         if _heliUnit == nil then
