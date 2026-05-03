@@ -6,7 +6,7 @@
 -- Load AFTER: mist, MOOSE, CTLD_dyn2VG.lua, VG_Economy.lua (optional)
 --
 -- WHAT IT DOES:
---   - Picks a RANDOM HVT zone from your 19 zones
+--   - Picks a RANDOM HVT zone from your configured zones
 --   - Spawns ONE small SF group there (CTLD-extractable)
 --   - Pops GREEN SMOKE at the spawn point
 --   - Sends a message to BLUE with the zone name + coordinates
@@ -15,8 +15,8 @@
 --   - Only ONE group is ever active at a time
 --   - Awards economy credits on successful extraction (if VG_Economy loaded)
 --
--- IMPORTANT: Remove or disable your 19 individual HVT triggers in the
--- mission editor (triggers 34,36,38...70). This script replaces them.
+-- IMPORTANT: Remove or disable your individual HVT triggers in the mission
+-- editor. This script replaces them.
 -- ============================================================================
 
 HVT = HVT or {}
@@ -31,7 +31,10 @@ HVT.ZoneNames = {
     "HVT 6", "HVT 7", "HVT 8", "HVT 9", "HVT 10",
     "HVT 11", "HVT 12", "HVT 13", "HVT 14", "HVT 15",
     "HVT 16", "HVT 17", "HVT 18", "HVT 19", "HVT 20",
-	"HVT 21", "HVT 22", "HVT 23", "HVT 24", "HVT 25",
+    "HVT 21", "HVT 22", "HVT 23", "HVT 24", "HVT 25",
+    "HVT 26", "HVT 27", "HVT 28", "HVT 29", "HVT 30",
+    "HVT 31", "HVT 32", "HVT 33", "HVT 34", "HVT 35",
+    "HVT 36", "HVT 37", "HVT 38", "HVT 39", "HVT 40",
 }
 
 -- Infantry composition for the SF group (ciribob CTLD format)
