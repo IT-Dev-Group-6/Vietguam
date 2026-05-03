@@ -74,11 +74,11 @@ jobs:
               echo
             } >> Reports/combined.md
 
-            afterburner report "$miz_path" --format md > "$report_path"
+            afterburner report --format md -- "$miz_path" > "$report_path"
             cat "$report_path" >> Reports/combined.md
             echo >> Reports/combined.md
 
-            if ! afterburner analyze "$miz_path" --fail-on critical; then
+            if ! afterburner analyze --fail-on critical -- "$miz_path"; then
               failed=1
             fi
           done <<< "$MIZ_FILES"
@@ -146,7 +146,10 @@ jobs:
               const labeled = line.match(/^([a-z ]+)\s*[:=]\s*(.+)$/i);
               if (labeled) {
                 const label = labeled[1].toLowerCase().replace(/\s+/g, ' ').trim();
-                const value = labeled[2].trim().replace(/^`+|`+$/g, '');
+                const value = labeled[2]
+                  .trim()
+                  .replace(/^[-*]\s+/, '')
+                  .replace(/^`+|`+$/g, '');
 
                 if (/\.miz$/i.test(value)) {
                   if (/(path|location)/.test(label) || value.includes('/')) {
@@ -230,9 +233,9 @@ jobs:
           mkdir -p Reports
           report_path="Reports/${MIZ_NAME}.md"
 
-          afterburner report "$MIZ_PATH" --format md > "$report_path"
+          afterburner report --format md -- "$MIZ_PATH" > "$report_path"
 
-          if afterburner analyze "$MIZ_PATH" --fail-on critical; then
+          if afterburner analyze --fail-on critical -- "$MIZ_PATH"; then
             echo "failed=0" >> "$GITHUB_OUTPUT"
           else
             echo "failed=1" >> "$GITHUB_OUTPUT"
