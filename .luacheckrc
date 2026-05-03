@@ -1,21 +1,48 @@
-std = "lua51"
-
 globals = {
-    -- DCS API
-    "trigger", "coalition", "country", "world", "timer",
-    "Group", "Unit", "StaticObject", "Airbase", "Controller",
-    "Weapon", "Object", "AI", "coord", "land", "atmosphere",
-    "radio", "env", "net",
+    -- DCS core API
+    "world", "trigger", "coalition", "country", "env", "timer",
+    "land", "atmosphere", "lfs", "net", "coord",
+    -- DCS classes
+    "Group", "Unit", "Airbase", "StaticObject", "Object",
+    "Controller", "Spot", "Weapon",
+    -- DCS functions
+    "missionCommands",
     -- MIST framework
     "mist",
-    -- Mission script namespaces
-    "csar",
+    -- CTLD framework
+    "ctld",
+    -- CSAR script
+    "CSAR",
+    -- MOOSE classes used in VG scripts
+    "ZONE", "SPAWN", "GROUP", "EVENT",
+    "MENU_MISSION", "MENU_MISSION_COMMAND",
+    "MENU_COALITION", "MENU_COALITION_COMMAND",
+    "MOOSE",
+    -- VG module globals
+    "DYNC", "VG_CTLD", "VG_HVT", "VG_ECONOMY", "VG_CTLD_OVERHAUL",
+    "VGEcon", "HVT",
+    -- shared script globals
+    "Spawn_Vehicle_1", "splash_damage_options", "GroundTable1", "GroundZoneTable1",
 }
 
 exclude_files = {
-    "**/mist_*.lua",
+    -- old mission versions
+    "Archive/**",
+    "Vietguam3C/**",
+    -- third-party frameworks and modified third-party scripts (not our code)
     "**/Moose*.lua",
+    "**/mist_*.lua",
     "**/Splash_Damage*.lua",
-    "**/CTLD_*.lua",
     "**/EWRS.lua",
+    "**/CSARVG2.lua",
+    "**/CTLD_dyn2VG.lua",
 }
+
+ignore = {
+    "211", -- unused variable
+    "212", "^_", -- unused argument / any warning about _-prefixed variables
+    "213", -- unused loop variable
+    "611", "612", "613", "614", -- trailing whitespace variants
+}
+
+max_line_length = false
