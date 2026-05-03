@@ -4,6 +4,23 @@ All notable changes to the Vietguam mission are listed here, newest first.
 
 ---
 
+## [3D6.2.4] — 2026-05-03
+- Drastically Reduced amount of enemy units on start up and overall for performance boost.
+- Changed Guam supply caches to be dynamic spawn to reduce frame rate and lag issues. Only a few will be active at any given time.
+- Upgraded the difficulty in the Northern SAM Sites
+- Removed Shoreline Patrol boats... Because nobody fucks with them but once every 10 weeks anyways.
+- Replaced various enemy units to improve performance.
+- Fixed issues with CSAR script attempting to index shit that didn't matter.
+- Fixed issues with the Extraction script.
+- Fixed issues with missing MIST objects.
+- Added new GM Bench lua to assist with future updates on the admin side.
+- Addressed issues with spawning Harriers and Helos at Orote.
+- Removed various static items and units causing lag and framerate issues.
+- Adjusted Special Forces Team size so that the OH-6 can now extract them.
+- Overhauled the Custom Briefing pages and mission brief to correctly reflect changes made.
+
+---
+
 ## [3D6.2.0] — 2026-04-11
 - Aircraft selection reverted to 1974 timeframe with period-correct weapons; aircraft and munitions available prior to late 1974 only
 - Implemented VG_Economy: credit economy, player ranking system, and weapon restrictions

@@ -11,8 +11,10 @@ globals = {
     "mist",
     -- CTLD framework
     "ctld",
-    -- CSAR script
-    "CSAR",
+    -- CSAR script (CSAR = uppercase namespace from v2, csar = lowercase from CSARVG3)
+    "CSAR", "csar",
+    -- DCS AI enum
+    "AI",
     -- MOOSE classes used in VG scripts
     "ZONE", "SPAWN", "GROUP", "EVENT",
     "MENU_MISSION", "MENU_MISSION_COMMAND",
@@ -42,6 +44,7 @@ ignore = {
     "211", -- unused variable
     "212", "^_", -- unused argument / any warning about _-prefixed variables
     "213", -- unused loop variable
+    "542", -- empty if branch (intentional stubs/commented-out debug in CSAR script)
     "611", "612", "613", "614", -- trailing whitespace variants
 }
 
