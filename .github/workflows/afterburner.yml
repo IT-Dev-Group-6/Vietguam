@@ -1,24 +1,32 @@
 name: Afterburner Mission Lint
 
 on:
-  push:
   pull_request:
-  merge_group:
+    types: [opened, synchronize, reopened]
+  issues:
+    types: [opened]
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 jobs:
-  analyze:
+  analyze-pr:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-
     permissions:
       contents: read
-
-    name: Analyze mission
+      pull-requests: write
+    name: Analyze mission (PR)
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
+
+      - name: Find miz file
+        id: miz
+        run: |
+          MIZ=$(find . -maxdepth 1 -name "*.miz" | sort | tail -1)
+          echo "path=$MIZ" >> "$GITHUB_OUTPUT"
+          echo "name=$(basename "$MIZ" .miz)" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -29,10 +37,124 @@ jobs:
         run: pip install git+https://github.com/TylerDOC1776/dcs-afterburner@master
 
       - name: Analyze mission
-        run: afterburner analyze Vietguam3D6.2.0.miz --json > afterburner-report.json
+        env:
+          MIZ_PATH: ${{ steps.miz.outputs.path }}
+          MIZ_NAME: ${{ steps.miz.outputs.name }}
+        run: |
+          mkdir -p Reports
+          afterburner analyze "$MIZ_PATH" --json > "Reports/$MIZ_NAME-report.json"
 
-      - name: Upload report
+      - name: Upload report artifact
         uses: actions/upload-artifact@v4
         with:
-          name: afterburner-report
-          path: afterburner-report.json
+          name: ${{ steps.miz.outputs.name }}-report
+          path: Reports/${{ steps.miz.outputs.name }}-report.json
+
+      - name: Post report to PR
+        uses: actions/github-script@v7
+        env:
+          MIZ_NAME: ${{ steps.miz.outputs.name }}
+        with:
+          script: |
+            const fs = require('fs');
+            const name = process.env.MIZ_NAME;
+            const report = fs.readFileSync(`Reports/${name}-report.json`, 'utf8');
+            const body = [
+              `## Afterburner Report — ${name}`,
+              '',
+              '<details><summary>Full JSON report</summary>',
+              '',
+              '```json',
+              report,
+              '```',
+              '',
+              '</details>'
+            ].join('\n');
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body
+            });
+
+  analyze-issue:
+    if: github.event_name == 'issues'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    name: Analyze mission (Issue)
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Parse miz path from issue body
+        id: miz
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const body = (context.payload.issue.body || '').trim();
+            const line = body.split('\n')[0].trim();
+            if (!line.endsWith('.miz')) {
+              core.info('Issue body does not start with a .miz path — skipping.');
+              core.setOutput('skip', 'true');
+              return;
+            }
+            const path = require('path');
+            core.setOutput('path', line);
+            core.setOutput('name', path.basename(line, '.miz'));
+            core.setOutput('skip', 'false');
+
+      - name: Set up Python
+        if: steps.miz.outputs.skip == 'false'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dcs-afterburner
+        if: steps.miz.outputs.skip == 'false'
+        run: pip install git+https://github.com/TylerDOC1776/dcs-afterburner@master
+
+      - name: Analyze mission
+        if: steps.miz.outputs.skip == 'false'
+        env:
+          MIZ_PATH: ${{ steps.miz.outputs.path }}
+          MIZ_NAME: ${{ steps.miz.outputs.name }}
+        run: |
+          mkdir -p Reports
+          afterburner analyze "$MIZ_PATH" --json > "Reports/$MIZ_NAME-report.json"
+
+      - name: Upload report artifact
+        if: steps.miz.outputs.skip == 'false'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.miz.outputs.name }}-report
+          path: Reports/${{ steps.miz.outputs.name }}-report.json
+
+      - name: Post report to issue
+        if: steps.miz.outputs.skip == 'false'
+        uses: actions/github-script@v7
+        env:
+          MIZ_NAME: ${{ steps.miz.outputs.name }}
+        with:
+          script: |
+            const fs = require('fs');
+            const name = process.env.MIZ_NAME;
+            const report = fs.readFileSync(`Reports/${name}-report.json`, 'utf8');
+            const body = [
+              `## Afterburner Report — ${name}`,
+              '',
+              '<details><summary>Full JSON report</summary>',
+              '',
+              '```json',
+              report,
+              '```',
+              '',
+              '</details>'
+            ].join('\n');
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body
+            });
