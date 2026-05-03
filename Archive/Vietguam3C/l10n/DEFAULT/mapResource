@@ -1,0 +1,21 @@
+mapResource = 
+{
+	["ResKey_Action_37"] = "Moose2.9.11.lua",
+	["ResKey_ImageBriefing_213"] = "Military Order JPG.jpg",
+	["ResKey_ImageBriefing_33"] = "VG Briefing 1.jpg",
+	["ResKey_Action_25"] = "CSARVG2.lua",
+	["ResKey_Action_178"] = "CTLD_dyn2VG.lua",
+	["ResKey_ImageBriefing_34"] = "VG Briefing 2.jpg",
+	["ResKey_ImageBriefing_35"] = "VG Briefing 3.jpg",
+	["ResKey_Action_39"] = "beacon.ogg",
+	["ResKey_Action_218"] = "BlastCore_VG.lua",
+	["ResKey_Action_219"] = "PersistentWorld.2.16e.lua",
+	["ResKey_Action_214"] = "Vietguam Dynamic Camps Guam.lua",
+	["ResKey_Action_40"] = "Morse.ogg",
+	["ResKey_Action_10"] = "mist_4_5_122.lua",
+	["ResKey_Action_38"] = "CSAR.ogg",
+	["ResKey_ImageBriefing_73"] = "Vietguam News Headlines.jpg",
+	["ResKey_ImageBriefing_36"] = "VG Briefing 4.jpg",
+	["ResKey_Action_181"] = "VietGuamMenu.lua",
+	["ResKey_ImageBriefing_81"] = "VG Briefing 5.jpg",
+} -- end of mapResource
