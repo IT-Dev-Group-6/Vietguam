@@ -11,8 +11,10 @@ globals = {
     "mist",
     -- CTLD framework
     "ctld",
-    -- CSAR script
-    "CSAR",
+    -- CSAR script (CSAR = uppercase namespace from v2, csar = lowercase from CSARVG3)
+    "CSAR", "csar",
+    -- DCS AI enum
+    "AI",
     -- MOOSE classes used in VG scripts
     "ZONE", "SPAWN", "GROUP", "EVENT",
     "MENU_MISSION", "MENU_MISSION_COMMAND",
