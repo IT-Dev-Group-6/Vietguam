@@ -1,75 +1,105 @@
 name: Afterburner Mission Lint
 
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
 on:
   pull_request:
     types: [opened, synchronize, reopened]
+    paths:
+      - "**/*.miz"
   issues:
-    types: [opened]
-
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    types: [opened, edited]
 
 jobs:
   analyze-pr:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pull-requests: write
-    name: Analyze mission (PR)
+    name: Analyze mission files from PR
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
-
-      - name: Find miz file
-        id: miz
-        run: |
-          MIZ=$(find . -maxdepth 1 -name "*.miz" | sort | tail -1)
-          echo "path=$MIZ" >> "$GITHUB_OUTPUT"
-          echo "name=$(basename "$MIZ" .miz)" >> "$GITHUB_OUTPUT"
+      - name: Checkout PR branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.head_ref }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Install dcs-afterburner
-        run: pip install git+https://github.com/TylerDOC1776/dcs-afterburner@master
+      - name: Install afterburner
+        run: pip install git+https://github.com/IT-Dev-Group-6/dcs-afterburner@master
 
-      - name: Analyze mission
+      - name: Find changed .miz files
+        id: changed
+        shell: bash
+        run: |
+          git fetch origin ${{ github.base_ref }}
+          mapfile -t files < <(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- '*.miz')
+
+          if ((${#files[@]} == 0)); then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          {
+            echo "skip=false"
+            echo "files<<EOF"
+            printf '%s\n' "${files[@]}"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Generate reports for changed files
+        id: report
+        if: steps.changed.outputs.skip == 'false'
+        shell: bash
         env:
-          MIZ_PATH: ${{ steps.miz.outputs.path }}
-          MIZ_NAME: ${{ steps.miz.outputs.name }}
+          MIZ_FILES: ${{ steps.changed.outputs.files }}
         run: |
           mkdir -p Reports
-          afterburner analyze "$MIZ_PATH" --json > "Reports/$MIZ_NAME-report.json"
+          failed=0
+          : > Reports/combined.md
 
-      - name: Upload report artifact
+          while IFS= read -r miz_path; do
+            [ -n "$miz_path" ] || continue
+
+            stem=$(basename "$miz_path" .miz)
+            report_path="Reports/${stem}.md"
+
+            {
+              echo "## Afterburner Report - ${miz_path}"
+              echo
+            } >> Reports/combined.md
+
+            afterburner report "$miz_path" --format md > "$report_path"
+            cat "$report_path" >> Reports/combined.md
+            echo >> Reports/combined.md
+
+            if ! afterburner analyze "$miz_path" --fail-on critical; then
+              failed=1
+            fi
+          done <<< "$MIZ_FILES"
+
+          echo "failed=$failed" >> "$GITHUB_OUTPUT"
+
+      - name: Upload report artifacts
+        if: steps.changed.outputs.skip == 'false'
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.miz.outputs.name }}-report
-          path: Reports/${{ steps.miz.outputs.name }}-report.json
+          name: afterburner-pr-reports
+          path: Reports/*.md
 
       - name: Post report to PR
+        if: steps.changed.outputs.skip == 'false'
         uses: actions/github-script@v7
-        env:
-          MIZ_NAME: ${{ steps.miz.outputs.name }}
         with:
           script: |
             const fs = require('fs');
-            const name = process.env.MIZ_NAME;
-            const report = fs.readFileSync(`Reports/${name}-report.json`, 'utf8');
-            const body = [
-              `## Afterburner Report — ${name}`,
-              '',
-              '<details><summary>Full JSON report</summary>',
-              '',
-              '```json',
-              report,
-              '```',
-              '',
-              '</details>'
-            ].join('\n');
+            const report = fs.readFileSync('Reports/combined.md', 'utf8');
+            const body = `## Mission Afterburner Report\n\n${report}`;
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -77,59 +107,143 @@ jobs:
               body
             });
 
+      - name: Fail on critical findings
+        if: steps.changed.outputs.skip == 'false' && steps.report.outputs.failed == '1'
+        run: |
+          echo "Critical findings detected. Review the PR comment for details."
+          exit 1
+
   analyze-issue:
     if: github.event_name == 'issues'
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      issues: write
-    name: Analyze mission (Issue)
+    name: Analyze mission file from issue
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
-      - name: Parse miz path from issue body
+      - name: Parse .miz path from issue body
         id: miz
         uses: actions/github-script@v7
         with:
           script: |
-            const body = (context.payload.issue.body || '').trim();
-            const line = body.split('\n')[0].trim();
-            if (!line.endsWith('.miz')) {
-              core.info('Issue body does not start with a .miz path — skipping.');
+            const path = require('path');
+            const body = context.payload.issue.body || '';
+            const lines = body.split(/\r?\n/);
+            let mizPath = '';
+            let mizName = '';
+            let mizDir = '';
+
+            for (const rawLine of lines) {
+              const line = rawLine
+                .trim()
+                .replace(/^[-*]\s+/, '')
+                .replace(/^`+|`+$/g, '');
+
+              if (!line) {
+                continue;
+              }
+
+              const labeled = line.match(/^([a-z ]+)\s*[:=]\s*(.+)$/i);
+              if (labeled) {
+                const label = labeled[1].toLowerCase().replace(/\s+/g, ' ').trim();
+                const value = labeled[2].trim().replace(/^`+|`+$/g, '');
+
+                if (/\.miz$/i.test(value)) {
+                  if (/(path|location)/.test(label) || value.includes('/')) {
+                    mizPath = value;
+                    break;
+                  }
+
+                  if (/(miz|mission|file|name)/.test(label)) {
+                    mizName = value;
+                    continue;
+                  }
+                }
+
+                if (/(path|location|directory|folder)/.test(label)) {
+                  mizDir = value;
+                }
+
+                continue;
+              }
+
+              if (/^\.?\/?[^:]+\.miz$/i.test(line)) {
+                mizPath = line;
+                break;
+              }
+            }
+
+            if (!mizPath && mizName) {
+              mizPath = mizDir
+                ? `${mizDir.replace(/\/+$/, '')}/${mizName.replace(/^\/+/, '')}`
+                : mizName;
+            }
+
+            if (!mizPath) {
+              core.info('Issue body does not contain a .miz path. Skipping.');
               core.setOutput('skip', 'true');
               return;
             }
-            const path = require('path');
-            core.setOutput('path', line);
-            core.setOutput('name', path.basename(line, '.miz'));
+
+            mizPath = mizPath.replace(/\\/g, '/').trim();
+
+            if (path.posix.isAbsolute(mizPath) || mizPath.split('/').includes('..')) {
+              core.setFailed(`Invalid .miz path: ${mizPath}`);
+              return;
+            }
+
+            mizPath = mizPath.replace(/^\.\//, '');
+
             core.setOutput('skip', 'false');
+            core.setOutput('path', mizPath);
+            core.setOutput('name', path.basename(mizPath, '.miz'));
+
+      - name: Validate mission file exists
+        if: steps.miz.outputs.skip == 'false'
+        shell: bash
+        env:
+          MIZ_PATH: ${{ steps.miz.outputs.path }}
+        run: |
+          if [ ! -f "$MIZ_PATH" ]; then
+            echo "Mission file not found: $MIZ_PATH"
+            exit 1
+          fi
 
       - name: Set up Python
         if: steps.miz.outputs.skip == 'false'
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Install dcs-afterburner
+      - name: Install afterburner
         if: steps.miz.outputs.skip == 'false'
-        run: pip install git+https://github.com/TylerDOC1776/dcs-afterburner@master
+        run: pip install git+https://github.com/IT-Dev-Group-6/dcs-afterburner@master
 
-      - name: Analyze mission
+      - name: Generate report
+        id: report
         if: steps.miz.outputs.skip == 'false'
+        shell: bash
         env:
           MIZ_PATH: ${{ steps.miz.outputs.path }}
           MIZ_NAME: ${{ steps.miz.outputs.name }}
         run: |
           mkdir -p Reports
-          afterburner analyze "$MIZ_PATH" --json > "Reports/$MIZ_NAME-report.json"
+          report_path="Reports/${MIZ_NAME}.md"
+
+          afterburner report "$MIZ_PATH" --format md > "$report_path"
+
+          if afterburner analyze "$MIZ_PATH" --fail-on critical; then
+            echo "failed=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "failed=1" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Upload report artifact
         if: steps.miz.outputs.skip == 'false'
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.miz.outputs.name }}-report
-          path: Reports/${{ steps.miz.outputs.name }}-report.json
+          name: ${{ steps.miz.outputs.name }}-afterburner-report
+          path: Reports/${{ steps.miz.outputs.name }}.md
 
       - name: Post report to issue
         if: steps.miz.outputs.skip == 'false'
@@ -140,21 +254,17 @@ jobs:
           script: |
             const fs = require('fs');
             const name = process.env.MIZ_NAME;
-            const report = fs.readFileSync(`Reports/${name}-report.json`, 'utf8');
-            const body = [
-              `## Afterburner Report — ${name}`,
-              '',
-              '<details><summary>Full JSON report</summary>',
-              '',
-              '```json',
-              report,
-              '```',
-              '',
-              '</details>'
-            ].join('\n');
+            const report = fs.readFileSync(`Reports/${name}.md`, 'utf8');
+            const body = `## Mission Afterburner Report - ${name}\n\n${report}`;
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
               issue_number: context.issue.number,
               body
             });
+
+      - name: Fail on critical findings
+        if: steps.miz.outputs.skip == 'false' && steps.report.outputs.failed == '1'
+        run: |
+          echo "Critical findings detected. Review the issue comment for details."
+          exit 1
