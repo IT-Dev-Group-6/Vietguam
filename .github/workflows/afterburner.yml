@@ -94,7 +94,7 @@ jobs:
         with:
           script: |
             const body = (context.payload.issue.body || '').trim();
-            const line = body.split('\n')[0].trim();
+            const line = body.split('\n')[0].trim().replace(/^[-*]\s+/, '');
             if (!line.endsWith('.miz')) {
               core.info('Issue body does not start with a .miz path — skipping.');
               core.setOutput('skip', 'true');
