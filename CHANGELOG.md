@@ -4,6 +4,66 @@ All notable changes to the Vietguam mission are listed here, newest first.
 
 ---
 
+## [6.3.60] — 2026-12-27
+Covers every change since the last public release, 3D6.2.4. Version numbers no longer use "3D".
+
+### Campaign
+- Added campaign saves. Open islands, captured bases, credits and ranks carry over a restart if the server allows it (see the README).
+- Changed island unlocks. Destroy 80% of an island's Red ground units to open the next one (was 100%). On Guam, capturing North West Field opens Lakenfield and capturing Won Pat opens South Hill.
+- Added Red counterattacks. Five vehicles drive to a base Blue captured, and three in a row that you fail to stop give it back to Red. Andersen, Olf Orote and Lilypad are safe.
+- Added Red base repairs. A Red base left alone for 30 minutes gets 10% of its garrison back, then 10% more every 10 minutes. Any hit restarts the clock.
+- Added Red supply convoys that repair damaged bases, 10% for each truck that arrives. They are marked on the F10 map.
+- Changed enemy CAP. MiG numbers follow the number of Blue players, from 2 up to 8 in the air. They may also come for you after kills near a Red airfield.
+- Changed the ending. Killing the VG Leader wins the campaign, but the mission goes on.
+
+### Ground war on Guam
+- Added Ranger patrols that search the jungle for VG camps, mark them with red smoke and call for an air strike. Blue smoke marks the Rangers.
+- Added Blue supply convoys that deliver munitions or fuel to Blue bases.
+- Added ambushes and MEDEVAC calls for both. Helicopter pilots have 15 minutes to pick up the wounded with CSAR.
+- Added VG mortar attacks near firebases, with a mortar team to hunt down.
+- Added intel. Each Special Forces extraction and each Ranger ambush you win marks a Red group on the F10 map.
+- Added target marks from the shop O-1 Bird Dog: F10 > Support > Request FAC mark.
+- Added radio voice calls for ground troops.
+
+### Economy
+- Changed kill rewards: infantry 5 (was 2), ground vehicles 10 (was 4), SAMs 25 (was 8), helicopters 25 (was 10), aircraft 40 (was 15), ships 60 (was 30). Enemy structures now pay 5.
+- Changed CSAR rescues to 50 credits (was 35).
+- Changed starting credits to 1,000 (was 250), and Blue gains 50 more every 10 minutes.
+- Changed the cost of dying to 25 credits and 25 rank points (was 100 of each). You keep half of your unlanded credits, and a CSAR rescue pays back the other half if you ejected.
+- Changed flight time pay. Every aircraft now earns it, up to 90 minutes a sortie.
+- Changed CTLD. Troops, vehicles, crates and FOBs now cost credits, with prices in the F10 menu. Unused troops, vehicles and large FOB crates are refunded.
+- Added Cost of War, the dollar cost of your sortie in the landing debrief.
+- Fixed the AH-1 Cobra in the AI Air Support shop. It took your credits and never showed up.
+- Removed shop items that did nothing (smoke markers, illumination flare, zone resupply) and the CTLD supply crates.
+
+### Aircraft and weapons
+- Added slots for the A-7E, F-8E, Mirage IIIO, Su-22 and AH-6L, plus more Viggen, F-104C and Mi-8 slots.
+- Added dynamic spawns for the A-7E, F-8E, F-100D, F-104G, Mirage IIIO, Su-22, A-37 and AH-6L, plus more Vietnam War Vessels aircraft.
+- Added ZELL launch platforms at Andersen for the F-104G and F-100D (DCS modules).
+- Changed the AH-64D to its gun and unguided rockets only, as a stand-in for the AH-1. The Harrier is limited to its gun pod, unguided bombs, unguided rockets and Sidewinders.
+- Changed the 1974 weapon rules. Guided missiles now have to be on an approved list, and scarce weapons are capped.
+- Changed base stock. Andersen starts with 750 of each munition and other airfields with 500. Automatic resupply runs every 30 minutes, up to 100 of each weapon.
+- Removed the T-45 and MB-339, and the F/A-18C from the carriers.
+
+### Support and navigation
+- Added three tankers: Texaco (boom), Arco (drogue) and Shell (carrier). Move Texaco or Arco with an F10 map marker.
+- Added TACAN beacons at Saipan, Tinian, Rota, North West Field, Won Pat and Olf Orote.
+- Added six kneeboard pages.
+- Changed the briefing images. Seven pages now show what you can do, plus a new front page.
+- Added more dynamic spawn pads at Firebase Lilypad.
+- Changed Andersen and Orote with a B-52 line, parked aircraft, hooches and revetments.
+- Turned on easy communications.
+
+### Fixes and performance
+- Fixed base capture. False "Red has captured" messages at mission start are gone, and North West Field no longer reports as Saipan.
+- Fixed troop pickup zones opening when Blue only flew over a Red base. Blue has to own the base.
+- Fixed loading troops at Won Pat after capturing it.
+- Fixed picking up a CTLD crate by hovering, which took far longer than the intended 10 seconds.
+- Fixed jungle camps, which stopped spawning for good after 100 camps.
+- Reduced script load from EWRS, CSAR and MIST.
+
+---
+
 ## [3D6.2.4] — 2026-05-03
 - Drastically Reduced amount of enemy units on start up and overall for performance boost.
 - Changed Guam supply caches to be dynamic spawn to reduce frame rate and lag issues. Only a few will be active at any given time.
