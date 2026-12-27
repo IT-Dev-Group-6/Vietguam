@@ -1,6 +1,6 @@
 # Vietguam
 
-![Vietguam](Docs/Goon_Squad_Vietguam_3d.png)
+![Vietguam](Vietguam_6.3.60_UpdateTitle.jpg)
 
 A DCS World co-op multiplayer mission for the **Mariana Islands** theater. Players fly for Blue against an AI Red force in a campaign that can carry over between server restarts.
 
