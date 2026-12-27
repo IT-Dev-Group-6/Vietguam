@@ -19,12 +19,14 @@ globals = {
     "ZONE", "SPAWN", "GROUP", "EVENT",
     "MENU_MISSION", "MENU_MISSION_COMMAND",
     "MENU_COALITION", "MENU_COALITION_COMMAND",
-    "MOOSE",
+    "MOOSE", "RECOVERYTANKER", "CALLSIGN",
     -- VG module globals
     "DYNC", "VG_CTLD", "VG_HVT", "VG_ECONOMY", "VG_CTLD_OVERHAUL",
     "VGEcon", "HVT",
+    "VGCamp", "VGCap", "VGCon", "VGCtr", "VGGW", "VGImm", "VGIntel", "VGRep", "VGSave", "VGTankers",
+    "VG_CAP_SPAWNERS", "VG_PERF_MIST_EVERY", "VG_FRAME_PROBE",
     -- shared script globals
-    "Spawn_Vehicle_1", "splash_damage_options", "GroundTable1", "GroundZoneTable1",
+    "Spawn_Vehicle_1", "splash_damage_options", "GroundTable1", "GroundZoneTable1", "tracked_weapons",
 }
 
 exclude_files = {
@@ -44,6 +46,7 @@ ignore = {
     "211", -- unused variable
     "212", "^_", -- unused argument / any warning about _-prefixed variables
     "213", -- unused loop variable
+    "431", -- shadowing upvalue (VG_RedCAP)
     "542", -- empty if branch (intentional stubs/commented-out debug in CSAR script)
     "611", "612", "613", "614", -- trailing whitespace variants
 }
